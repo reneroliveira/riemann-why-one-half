@@ -39,3 +39,20 @@ The graph in the zero-pair scene uses the constant log(2π) and up to 80 conjuga
 - https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/zeta-paper_v2.pdf
 - https://leanprover-community.github.io/blog/posts/riemann-hypothesis/
 - https://math.mit.edu/~drew/grh/
+
+## Prepare the public editions
+
+The render above creates the 9 min 54 s master. To generate both editions with the AI disclaimer, first encode the smaller copy from that master. The following step adds the same nine seconds to the two videos, the two subtitle tracks and every chapter. It checks the packet hashes and timing of the original content. FFmpeg needs libx264, AAC, drawtext and ffprobe.
+
+~~~sh
+ffmpeg -i output/Why-one-half.mp4 -map 0:v:0 -map 0:a:0 -map 0:s:0 -map 0:s:1 \
+  -map_chapters 0 -vf "fps=18,scale=960:540:flags=bicubic" -c:v libx264 \
+  -preset veryfast -crf 23 -pix_fmt yuv420p -c:a aac -b:a 64k -ac 1 \
+  -movflags +faststart -c:s copy output/mobile.mp4
+python film/prepend_slate.py output/Why-one-half.mp4 output/mobile.mp4 --out docs/assets
+for lang in en pt-BR; do
+  ffmpeg -y -i "docs/assets/Why-one-half.$lang.srt" "docs/assets/$lang.vtt"
+done
+~~~
+
+The website is in `docs/`. The source-only ZIP omits the two MP4s. The complete project archive already contains the expanded source files. Run `python film/package_source.py` to restore the source download button for a local copy of the website or to refresh the bundle after editing the project.
