@@ -1,0 +1,623 @@
+WEBVTT
+
+00:00.000 --> 00:03.600
+A personal mathematics experiment
+This video was produced entirely with AI.
+
+00:03.600 --> 00:06.700
+I have not independently verified
+any claims or results.
+
+00:06.700 --> 00:09.000
+I make no claim that the proof is correct.
+
+00:09.700 --> 00:12.935
+How many ways can you choose
+6 people from a group of 12?
+
+00:13.235 --> 00:16.896
+924. Now here’s a stranger question.
+
+00:17.196 --> 00:21.282
+Why does that answer
+have to be divisible by both 7 and 11?
+
+00:22.617 --> 00:25.809
+Write 12 choose 6
+as a fraction of factorials.
+
+00:26.109 --> 00:28.288
+7 and 11 both appear upstairs.
+
+00:28.333 --> 00:30.303
+Neither can appear downstairs.
+
+00:30.603 --> 00:32.799
+So their product divides our answer.
+
+00:33.099 --> 00:35.184
+And choosing exactly 6 people
+
+00:35.229 --> 00:38.702
+gives fewer possibilities
+than choosing any subset at all.
+
+00:40.033 --> 00:42.698
+Now double any positive integer, n.
+
+00:42.743 --> 00:47.364
+Every prime between n and 2n
+survives the same cancellation.
+
+00:47.664 --> 00:50.169
+Their product fits under 4 to the power n.
+
+00:50.469 --> 00:53.454
+Take logarithms,
+and a product becomes a sum.
+
+00:53.499 --> 00:55.639
+We’ve bounded a count of primes,
+
+00:55.684 --> 00:59.592
+weighted by their logarithms,
+just by measuring one integer.
+
+01:00.908 --> 01:02.884
+This little trick is a way into
+
+01:02.929 --> 01:07.359
+Levent Alpöge’s first Riemann
+hypothesis proof, discovered with Claude.
+
+01:07.659 --> 01:09.419
+The Lean and Mathlib teams
+
+01:09.464 --> 01:13.304
+verified the formal
+proof in November of 2026.
+
+01:13.604 --> 01:16.814
+We’ll follow Michael Rubinstein’s guide
+to the zeta case,
+
+01:16.859 --> 01:20.380
+and see why a square root
+turns up in the middle of the argument.
+
+01:21.700 --> 01:23.625
+Here’s the Riemann zeta function.
+
+01:23.670 --> 01:27.516
+Start by adding inverse powers
+of the positive integers.
+
+01:27.816 --> 01:30.291
+To the right of 1, unique factorization
+
+01:30.336 --> 01:33.483
+lets us rewrite the sum
+as a product over primes.
+
+01:33.783 --> 01:35.283
+Expand those factors.
+
+01:35.328 --> 01:39.443
+For instance, the term for 12
+comes from 2², times 3.
+
+01:39.488 --> 01:41.327
+It appears exactly once.
+
+01:42.658 --> 01:46.093
+Analytic continuation
+extends zeta into this strip,
+
+01:46.138 --> 01:49.029
+where the original series
+no longer converges.
+
+01:49.329 --> 01:50.789
+Slide up the middle line.
+
+01:50.834 --> 01:54.142
+On the right,
+we’re tracing the actual output of zeta.
+
+01:54.442 --> 01:56.029
+Watch it pass through zero.
+
+01:56.074 --> 01:58.872
+That’s the first positive height
+where this happens.
+
+01:59.172 --> 02:03.985
+The Riemann hypothesis says
+every zero in the strip has real part 1/2.
+
+02:05.325 --> 02:08.108
+How could counting primes
+pin those dots to a line?
+
+02:08.408 --> 02:10.092
+Start with a row of integers.
+
+02:10.138 --> 02:12.816
+Keep the primes, and also their powers.
+
+02:13.116 --> 02:15.215
+4 and 8 each get the weight log 2.
+
+02:15.260 --> 02:18.227
+9 gets log 3. 6 gets nothing.
+
+02:18.528 --> 02:20.568
+These are the weights that appear
+
+02:20.613 --> 02:24.898
+when you take the logarithmic derivative
+of the prime product, with a minus sign.
+
+02:26.200 --> 02:28.560
+Now slide a cutoff, x, to the right.
+
+02:28.605 --> 02:31.568
+Each weight switches on
+as the cutoff passes it.
+
+02:31.868 --> 02:34.943
+Watch 5. At 5, its contribution is zero.
+
+02:34.988 --> 02:38.490
+At 10, it’s log 5. At 15, twice that.
+
+02:38.790 --> 02:41.200
+Every prime power draws a ramp like this.
+
+02:41.245 --> 02:44.436
+Add all the ramps,
+and call the result S(x).
+
+02:45.742 --> 02:47.774
+Most of that growth is predictable.
+
+02:47.819 --> 02:51.686
+Subtract this smooth curve,
+where γ is Euler’s constant.
+
+02:51.986 --> 02:55.114
+Call the tiny leftover G.
+Let’s magnify it.
+
+02:55.414 --> 02:58.884
+Here’s the surprise.
+We can draw almost the same wiggles
+
+02:58.929 --> 03:01.806
+using just the first few pairs
+of zeta zeros.
+
+03:02.106 --> 03:03.663
+As more pairs join in,
+
+03:03.708 --> 03:07.175
+see how the gold trace picks up
+the finer bends of the blue one.
+
+03:08.492 --> 03:11.302
+Why does this work?
+In the explicit formula,
+
+03:11.347 --> 03:15.928
+a zero contributes a constant
+times x raised to that complex zero.
+
+03:16.228 --> 03:19.198
+Write the zero as β + it.
+
+03:19.243 --> 03:23.174
+The imaginary part sets
+the rhythm on a logarithmic axis.
+
+03:23.474 --> 03:25.364
+The real part sets the size.
+
+03:25.409 --> 03:30.131
+Change β from 1/2 to 3/4,
+and watch the peaks grow faster.
+
+03:30.431 --> 03:31.896
+But waves can cancel.
+
+03:31.941 --> 03:34.519
+We’ll come back to how
+the proof gets around that.
+
+03:35.825 --> 03:42.302
+Here’s the target. Keep G below
+x^(1/2 + ε), for every positive ε.
+
+03:42.602 --> 03:47.272
+The proof only needs this on certain
+long intervals, arbitrarily far out.
+
+03:47.317 --> 03:49.208
+And it only needs an upper bound.
+
+03:49.508 --> 03:53.403
+That’s exactly the direction
+our old divisibility trick gives us.
+
+03:53.448 --> 03:58.069
+We just need much finer control
+than a binomial coefficient can offer.
+
+03:59.408 --> 04:03.902
+To see the new idea, try counting
+the roots of a nonzero polynomial.
+
+04:04.202 --> 04:08.802
+If each root occurs 3 times,
+then 3 roots already use up 9 degrees.
+
+04:09.102 --> 04:12.127
+In general, divide the degree
+by the multiplicity
+
+04:12.172 --> 04:14.448
+to bound the number of distinct roots.
+
+04:14.748 --> 04:19.813
+Stepanov used this idea to count
+points on curves over finite fields.
+
+04:19.858 --> 04:22.783
+What could play the role
+of multiplicity for primes?
+
+04:24.117 --> 04:25.892
+Think of repeated factors.
+
+04:25.937 --> 04:31.202
+If 3 divides every entry of one integer
+matrix, and also every entry of another,
+
+04:31.247 --> 04:33.276
+what happens when we multiply them?
+
+04:33.576 --> 04:37.003
+Every entry of the product
+is a sum of multiples of 9.
+
+04:37.303 --> 04:41.658
+Multiply by a third such matrix,
+and you get a factor of 27.
+
+04:41.703 --> 04:44.760
+The exponents add up, one step at a time.
+
+04:45.060 --> 04:47.932
+So what matrices
+could possibly know about primes?
+
+04:49.242 --> 04:50.665
+Start with a square lattice.
+
+04:50.710 --> 04:53.863
+Count the dots on each circle
+by its squared radius.
+
+04:54.163 --> 04:58.894
+At 1 there are 4. At 2, another 4.
+At 3, none. And at 5, 8.
+
+04:59.194 --> 05:02.456
+Store those counts
+as coefficients of a power series.
+
+05:02.501 --> 05:03.922
+This is a theta series.
+
+05:04.222 --> 05:07.632
+It has two useful faces.
+Its coefficients count things,
+
+05:07.677 --> 05:13.089
+and for a fixed input between 0 and 1,
+its terms decay like a Gaussian.
+
+05:14.408 --> 05:19.030
+A theta lift uses a theta function
+to turn one function into another.
+
+05:19.330 --> 05:22.020
+In a finite version, picture a matrix.
+
+05:22.065 --> 05:25.535
+Each entry uses derivatives
+of a special theta series
+
+05:25.580 --> 05:27.620
+attached to a pair of lattices.
+
+05:27.920 --> 05:30.350
+Here we actually differentiate functions.
+
+05:30.395 --> 05:33.779
+Their derivatives carry
+information about prime factors.
+
+05:35.117 --> 05:38.082
+Here’s a smaller example
+from Rubinstein’s guide.
+
+05:38.127 --> 05:41.423
+This cousin of sine
+is called the lemniscate sine.
+
+05:41.723 --> 05:44.788
+Its 17th derivative at zero is an integer.
+
+05:44.833 --> 05:47.433
+Look how many factors of 3 it contains.
+
+05:47.733 --> 05:51.693
+Why 3? In the Gaussian integers,
+5 splits into two factors,
+
+05:51.738 --> 05:54.736
+while 3 stays prime. We call 3 inert.
+
+05:55.036 --> 05:59.186
+For these inert primes, there’s
+a formula guaranteeing divisibility.
+
+05:59.231 --> 06:03.774
+For 3, it predicts at least 6 copies.
+We get exactly 6.
+
+06:05.075 --> 06:08.177
+The special theta lifts
+have a related guarantee.
+
+06:08.222 --> 06:12.726
+Here’s the shape of one contribution,
+before rounding and other losses.
+
+06:13.026 --> 06:16.621
+Take the derivative order, a,
+divide by a prime power,
+
+06:16.666 --> 06:19.908
+subtract a weight,
+and keep only the positive part.
+
+06:20.208 --> 06:21.599
+Now pull out the weight.
+
+06:21.644 --> 06:25.167
+If x is a divided by that weight,
+there’s our ramp again.
+
+06:25.467 --> 06:28.947
+And chaining the lifts
+lets the divisibility accumulate.
+
+06:28.992 --> 06:32.489
+This is the analogue
+of Stepanov’s multiplicity.
+
+06:33.825 --> 06:36.125
+Divisibility is only half the job.
+
+06:36.170 --> 06:38.717
+We also need to measure
+the size of the map.
+
+06:39.017 --> 06:41.292
+Imagine how far it stretches vectors,
+
+06:41.337 --> 06:44.364
+and how much space a cell
+of each lattice takes up.
+
+06:44.664 --> 06:48.995
+The proof compares those measurements with
+the prime factors forced into the map.
+
+06:49.040 --> 06:52.485
+The large terms match,
+even down to the linear term.
+
+06:52.785 --> 06:55.150
+It also has to control denominators
+
+06:55.195 --> 06:59.325
+and show that many maps together
+reach almost the whole target space.
+
+06:59.370 --> 07:02.121
+Those are major theorems we’re using here.
+
+07:03.450 --> 07:05.749
+So how many lifts
+should we chain together?
+
+07:05.794 --> 07:07.517
+Let’s say x is 10,000.
+
+07:07.817 --> 07:09.562
+There’s a cost at the two ends.
+
+07:09.607 --> 07:12.472
+We collect the gain
+from divisibility m times,
+
+07:12.517 --> 07:15.439
+so the cost per lift falls like x/m.
+
+07:15.739 --> 07:19.699
+But the accumulated errors,
+after the same division, grow like m.
+
+07:19.999 --> 07:24.513
+Try 10 lifts. Then 1,000.
+Either way, one cost is 1,000.
+
+07:24.813 --> 07:27.723
+At 100 lifts, both costs are just 100.
+
+07:27.768 --> 07:30.843
+In general,
+they balance at the square root of x.
+
+07:32.158 --> 07:34.448
+Two more costs come from the dimensions
+
+07:34.493 --> 07:37.249
+and the size of a table
+of residue classes.
+
+07:37.549 --> 07:39.474
+The proof chooses those parameters
+
+07:39.519 --> 07:44.517
+so neither cost spoils the square root,
+allowing tiny extra powers of x.
+
+07:44.817 --> 07:47.116
+That’s why the length
+of the chain matters.
+
+07:47.161 --> 07:52.980
+If the rising cost grew like m² instead,
+the best exponent here would be 2/3.
+
+07:54.283 --> 07:58.212
+One last obstacle.
+The construction favors certain primes.
+
+07:58.257 --> 08:00.334
+We need a statement about all of them.
+
+08:00.634 --> 08:03.904
+The original proof groups
+prime powers by remainders,
+
+08:03.949 --> 08:07.922
+then averages over shifts
+so every column gets equal time.
+
+08:08.222 --> 08:10.132
+Two arithmetic tests remain.
+
+08:10.177 --> 08:13.825
+Think of them as signs.
+Multiply out the two factors.
+
+08:14.125 --> 08:15.665
+The 1 counts everything.
+
+08:15.710 --> 08:18.767
+The other three terms give
+signed versions of our sum.
+
+08:19.067 --> 08:21.742
+By choosing
+the two auxiliary primes carefully,
+
+08:21.787 --> 08:24.387
+the proof keeps
+all three corrections small.
+
+08:24.432 --> 08:26.739
+That gives the upper bound on G.
+
+08:28.075 --> 08:29.210
+Back to the waves.
+
+08:29.255 --> 08:32.547
+Could a zero off the line
+hide behind cancellations?
+
+08:32.847 --> 08:36.762
+A Mellin transform turns
+our remainder into a complex function.
+
+08:36.807 --> 08:39.826
+A zero of zeta
+in the strip becomes a pole,
+
+08:39.871 --> 08:42.162
+a point where that function blows up.
+
+08:42.462 --> 08:45.877
+Taking high derivatives
+concentrates the integral’s weight
+
+08:45.922 --> 08:49.451
+inside one of the long intervals
+where we control G.
+
+08:50.783 --> 08:52.762
+Here’s why an upper bound helps.
+
+08:52.807 --> 08:56.962
+Add a number to its absolute value.
+Everything negative disappears.
+
+08:57.262 --> 09:01.487
+The triangle inequality applies
+that trick to the weighted integral.
+
+09:01.532 --> 09:05.870
+It bounds an oscillating term
+together with a nonoscillating one.
+
+09:06.170 --> 09:08.078
+If a pole lay too far right,
+
+09:08.123 --> 09:11.773
+we could tune the frequency
+so one pole was uniquely closest.
+
+09:12.073 --> 09:16.023
+Its contribution to high derivatives
+would then outgrow the bound.
+
+09:16.068 --> 09:18.422
+More distant poles couldn’t cancel it.
+
+09:19.742 --> 09:24.640
+So for every positive ε, there are no
+zeros to the right of this boundary.
+
+09:24.940 --> 09:29.635
+Let ε shrink. The functional equation
+reflects zeros across the middle,
+
+09:29.680 --> 09:31.644
+ruling out the left side too.
+
+09:31.944 --> 09:33.871
+That leaves exactly one line.
+
+09:35.200 --> 09:39.544
+We started with 7 and 11 hiding
+inside a binomial coefficient.
+
+09:39.844 --> 09:42.465
+In Alpöge’s proof, a chain of theta lifts
+
+09:42.510 --> 09:44.124
+plays the part of that integer.
+
+09:44.424 --> 09:46.699
+And the same 1/2 appears twice.
+
+09:46.744 --> 09:48.974
+Once in the best length of the chain,
+
+09:49.019 --> 09:52.181
+and once in the location
+of every nontrivial zero.

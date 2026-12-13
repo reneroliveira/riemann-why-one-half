@@ -1,0 +1,548 @@
+[
+ {
+  "start": 0.7,
+  "end": 3.8146666666666667,
+  "text": "How many ways can you choose six people from a group of twelve?",
+  "scene": 0
+ },
+ {
+  "start": 4.234666666666667,
+  "end": 7.776,
+  "text": "Nine hundred and twenty-four. Now here's a stranger question.",
+  "scene": 0
+ },
+ {
+  "start": 8.196,
+  "end": 12.162291666666667,
+  "text": "Why does that answer have to be divisible by both seven and eleven?",
+  "scene": 0
+ },
+ {
+  "start": 13.616666666666665,
+  "end": 16.688666666666666,
+  "text": "Write twelve choose six as a fraction of factorials.",
+  "scene": 1
+ },
+ {
+  "start": 17.108666666666664,
+  "end": 21.18333333333333,
+  "text": "Seven and eleven both appear upstairs. Neither can appear downstairs.",
+  "scene": 1
+ },
+ {
+  "start": 21.60333333333333,
+  "end": 23.679291666666664,
+  "text": "So their product divides our answer.",
+  "scene": 1
+ },
+ {
+  "start": 24.099291666666666,
+  "end": 29.581958333333333,
+  "text": "And choosing exactly six people gives fewer possibilities than choosing any subset at all.",
+  "scene": 1
+ },
+ {
+  "start": 31.033333333333335,
+  "end": 38.244,
+  "text": "Now double any positive integer, n. Every prime between n and twice n survives the same cancellation.",
+  "scene": 2
+ },
+ {
+  "start": 38.664,
+  "end": 41.049125000000004,
+  "text": "Their product fits under four to the power n.",
+  "scene": 2
+ },
+ {
+  "start": 41.469125000000005,
+  "end": 50.471791666666675,
+  "text": "Take logarithms, and a product becomes a sum. We've bounded a count of primes, weighted by their logarithms, just by measuring one integer.",
+  "scene": 2
+ },
+ {
+  "start": 51.90833333333334,
+  "end": 58.23887500000001,
+  "text": "This little trick is a way into Levent Alpöge's first Riemann hypothesis proof, discovered with Claude.",
+  "scene": 3
+ },
+ {
+  "start": 58.658875,
+  "end": 64.18354166666667,
+  "text": "The Lean and Mathlib teams verified the formal proof in November of twenty twenty-six.",
+  "scene": 3
+ },
+ {
+  "start": 64.60354166666667,
+  "end": 71.25954166666668,
+  "text": "We'll follow Michael Rubinstein's guide to the zeta case, and see why a square root turns up in the middle of the argument.",
+  "scene": 3
+ },
+ {
+  "start": 72.7,
+  "end": 78.396,
+  "text": "Here's the Riemann zeta function. Start by adding inverse powers of the positive integers.",
+  "scene": 4
+ },
+ {
+  "start": 78.816,
+  "end": 84.36266666666667,
+  "text": "To the right of one, unique factorization lets us rewrite the sum as a product over primes.",
+  "scene": 4
+ },
+ {
+  "start": 84.78266666666667,
+  "end": 92.20666666666668,
+  "text": "Expand those factors. For instance, the term for twelve comes from two squared, times three. It appears exactly once.",
+  "scene": 4
+ },
+ {
+  "start": 93.65833333333333,
+  "end": 99.90899999999999,
+  "text": "Analytic continuation extends zeta into this strip, where the original series no longer converges.",
+  "scene": 5
+ },
+ {
+  "start": 100.329,
+  "end": 105.02233333333332,
+  "text": "Slide up the middle line. On the right, we're tracing the actual output of zeta.",
+  "scene": 5
+ },
+ {
+  "start": 105.44233333333332,
+  "end": 109.75166666666665,
+  "text": "Watch it pass through zero. That's the first positive height where this happens.",
+  "scene": 5
+ },
+ {
+  "start": 110.17166666666665,
+  "end": 114.86499999999998,
+  "text": "The Riemann hypothesis says every zero in the strip has real part one half.",
+  "scene": 5
+ },
+ {
+  "start": 116.325,
+  "end": 118.9875,
+  "text": "How could counting primes pin those dots to a line?",
+  "scene": 6
+ },
+ {
+  "start": 119.4075,
+  "end": 123.6955,
+  "text": "Start with a row of integers. Keep the primes, and also their powers.",
+  "scene": 6
+ },
+ {
+  "start": 124.1155,
+  "end": 129.1075,
+  "text": "Four and eight each get the weight log two. Nine gets log three. Six gets nothing.",
+  "scene": 6
+ },
+ {
+  "start": 129.5275,
+  "end": 135.77816666666666,
+  "text": "These are the weights that appear when you take the logarithmic derivative of the prime product, with a minus sign.",
+  "scene": 6
+ },
+ {
+  "start": 137.2,
+  "end": 142.44799999999998,
+  "text": "Now slide a cutoff, x, to the right. Each weight switches on as the cutoff passes it.",
+  "scene": 7
+ },
+ {
+  "start": 142.868,
+  "end": 149.37016666666665,
+  "text": "Watch five. At five, its contribution is zero. At ten, it's log five. At fifteen, twice that.",
+  "scene": 7
+ },
+ {
+  "start": 149.79016666666666,
+  "end": 155.3155,
+  "text": "Every prime power draws a ramp like this. Add all the ramps, and call the result S of x.",
+  "scene": 7
+ },
+ {
+  "start": 156.74166666666665,
+  "end": 162.56566666666666,
+  "text": "Most of that growth is predictable. Subtract this smooth curve, where gamma is Euler's constant.",
+  "scene": 8
+ },
+ {
+  "start": 162.98566666666665,
+  "end": 165.99366666666666,
+  "text": "Call the tiny leftover G. Let's magnify it.",
+  "scene": 8
+ },
+ {
+  "start": 166.41366666666664,
+  "end": 172.68566666666663,
+  "text": "Here's the surprise. We can draw almost the same wiggles using just the first few pairs of zeta zeros.",
+  "scene": 8
+ },
+ {
+  "start": 173.10566666666665,
+  "end": 178.05499999999998,
+  "text": "As more pairs join in, see how the gold trace picks up the finer bends of the blue one.",
+  "scene": 8
+ },
+ {
+  "start": 179.49166666666665,
+  "end": 186.80766666666665,
+  "text": "Why does this work? In the explicit formula, a zero contributes a constant times x raised to that complex zero.",
+  "scene": 9
+ },
+ {
+  "start": 187.22766666666666,
+  "end": 194.05433333333332,
+  "text": "Write the zero as beta plus i times t. The imaginary part sets the rhythm on a logarithmic axis.",
+  "scene": 9
+ },
+ {
+  "start": 194.47433333333333,
+  "end": 201.01120833333334,
+  "text": "The real part sets the size. Change beta from one half to three quarters, and watch the peaks grow faster.",
+  "scene": 9
+ },
+ {
+  "start": 201.43120833333333,
+  "end": 205.39920833333332,
+  "text": "But waves can cancel. We'll come back to how the proof gets around that.",
+  "scene": 9
+ },
+ {
+  "start": 206.825,
+  "end": 213.18233333333333,
+  "text": "Here's the target. Keep G below x to the one half plus epsilon, for every positive epsilon.",
+  "scene": 10
+ },
+ {
+  "start": 213.60233333333332,
+  "end": 220.08766666666665,
+  "text": "The proof only needs this on certain long intervals, arbitrarily far out. And it only needs an upper bound.",
+  "scene": 10
+ },
+ {
+  "start": 220.50766666666667,
+  "end": 228.949,
+  "text": "That's exactly the direction our old divisibility trick gives us. We just need much finer control than a binomial coefficient can offer.",
+  "scene": 10
+ },
+ {
+  "start": 230.40833333333333,
+  "end": 234.78166666666667,
+  "text": "To see the new idea, try counting the roots of a nonzero polynomial.",
+  "scene": 11
+ },
+ {
+  "start": 235.20166666666668,
+  "end": 239.68166666666667,
+  "text": "If each root occurs three times, then three roots already use up nine degrees.",
+  "scene": 11
+ },
+ {
+  "start": 240.1016666666667,
+  "end": 245.32833333333335,
+  "text": "In general, divide the degree by the multiplicity to bound the number of distinct roots.",
+  "scene": 11
+ },
+ {
+  "start": 245.74833333333333,
+  "end": 253.663,
+  "text": "Stepanov used this idea to count points on curves over finite fields. What could play the role of multiplicity for primes?",
+  "scene": 11
+ },
+ {
+  "start": 255.11666666666667,
+  "end": 264.15625,
+  "text": "Think of repeated factors. If three divides every entry of one integer matrix, and also every entry of another, what happens when we multiply them?",
+  "scene": 12
+ },
+ {
+  "start": 264.57625,
+  "end": 267.8829166666667,
+  "text": "Every entry of the product is a sum of multiples of nine.",
+  "scene": 12
+ },
+ {
+  "start": 268.3029166666667,
+  "end": 275.64020833333336,
+  "text": "Multiply by a third such matrix, and you get a factor of twenty-seven. The exponents add up, one step at a time.",
+  "scene": 12
+ },
+ {
+  "start": 276.0602083333333,
+  "end": 278.81220833333333,
+  "text": "So what matrices could possibly know about primes?",
+  "scene": 12
+ },
+ {
+  "start": 280.2416666666667,
+  "end": 284.743,
+  "text": "Start with a square lattice. Count the dots on each circle by its squared radius.",
+  "scene": 13
+ },
+ {
+  "start": 285.163,
+  "end": 289.77387500000003,
+  "text": "At one there are four. At two, another four. At three, none. And at five, eight.",
+  "scene": 13
+ },
+ {
+  "start": 290.19387500000005,
+  "end": 294.80187500000005,
+  "text": "Store those counts as coefficients of a power series. This is a theta series.",
+  "scene": 13
+ },
+ {
+  "start": 295.221875,
+  "end": 303.9685416666667,
+  "text": "It has two useful faces. Its coefficients count things, and for a fixed input between zero and one, its terms decay like a Gaussian.",
+  "scene": 13
+ },
+ {
+  "start": 305.40833333333336,
+  "end": 309.9096666666667,
+  "text": "A theta lift uses a theta function to turn one function into another.",
+  "scene": 14
+ },
+ {
+  "start": 310.3296666666667,
+  "end": 318.50033333333334,
+  "text": "In a finite version, picture a matrix. Each entry uses derivatives of a special theta series attached to a pair of lattices.",
+  "scene": 14
+ },
+ {
+  "start": 318.92033333333336,
+  "end": 324.65900000000005,
+  "text": "Here we actually differentiate functions. Their derivatives carry information about prime factors.",
+  "scene": 14
+ },
+ {
+  "start": 326.1166666666667,
+  "end": 332.30333333333334,
+  "text": "Here's a smaller example from Rubinstein's guide. This cousin of sine is called the lemniscate sine.",
+  "scene": 15
+ },
+ {
+  "start": 332.72333333333336,
+  "end": 338.3126666666667,
+  "text": "Its seventeenth derivative at zero is an integer. Look how many factors of three it contains.",
+  "scene": 15
+ },
+ {
+  "start": 338.73266666666666,
+  "end": 345.61562499999997,
+  "text": "Why three? In the Gaussian integers, five splits into two factors, while three stays prime. We call three inert.",
+  "scene": 15
+ },
+ {
+  "start": 346.03562500000004,
+  "end": 354.6542916666667,
+  "text": "For these inert primes, there's a formula guaranteeing divisibility. For three, it predicts at least six copies. We get exactly six.",
+  "scene": 15
+ },
+ {
+  "start": 356.075,
+  "end": 363.60566666666665,
+  "text": "The special theta lifts have a related guarantee. Here's the shape of one contribution, before rounding and other losses.",
+  "scene": 16
+ },
+ {
+  "start": 364.02566666666667,
+  "end": 370.78833333333336,
+  "text": "Take the derivative order, a, divide by a prime power, subtract a weight, and keep only the positive part.",
+  "scene": 16
+ },
+ {
+  "start": 371.2083333333333,
+  "end": 376.046625,
+  "text": "Now pull out the weight. If x is a divided by that weight, there's our ramp again.",
+  "scene": 16
+ },
+ {
+  "start": 376.466625,
+  "end": 383.3685416666667,
+  "text": "And chaining the lifts lets the divisibility accumulate. This is the analogue of Stepanov's multiplicity.",
+  "scene": 16
+ },
+ {
+  "start": 384.825,
+  "end": 389.59725,
+  "text": "Divisibility is only half the job. We also need to measure the size of the map.",
+  "scene": 17
+ },
+ {
+  "start": 390.01725,
+  "end": 395.2439166666667,
+  "text": "Imagine how far it stretches vectors, and how much space a cell of each lattice takes up.",
+  "scene": 17
+ },
+ {
+  "start": 395.66391666666664,
+  "end": 403.36524999999995,
+  "text": "The proof compares those measurements with the prime factors forced into the map. The large terms match, even down to the linear term.",
+  "scene": 17
+ },
+ {
+  "start": 403.78525,
+  "end": 413.00125,
+  "text": "It also has to control denominators and show that many maps together reach almost the whole target space. Those are major theorems we're using here.",
+  "scene": 17
+ },
+ {
+  "start": 414.45,
+  "end": 418.39666666666665,
+  "text": "So how many lifts should we chain together? Let's say x is ten thousand.",
+  "scene": 18
+ },
+ {
+  "start": 418.81666666666666,
+  "end": 426.31870833333335,
+  "text": "There's a cost at the two ends. We collect the gain from divisibility m times, so the cost per lift falls like x over m.",
+  "scene": 18
+ },
+ {
+  "start": 426.7387083333333,
+  "end": 430.5787083333333,
+  "text": "But the accumulated errors, after the same division, grow like m.",
+  "scene": 18
+ },
+ {
+  "start": 430.99870833333335,
+  "end": 435.39337500000005,
+  "text": "Try ten lifts. Then a thousand. Either way, one cost is a thousand.",
+  "scene": 18
+ },
+ {
+  "start": 435.813375,
+  "end": 441.72270833333334,
+  "text": "At a hundred lifts, both costs are just a hundred. In general, they balance at the square root of x.",
+  "scene": 18
+ },
+ {
+  "start": 443.1583333333333,
+  "end": 448.12899999999996,
+  "text": "Two more costs come from the dimensions and the size of a table of residue classes.",
+  "scene": 19
+ },
+ {
+  "start": 448.549,
+  "end": 455.397,
+  "text": "The proof chooses those parameters so neither cost spoils the square root, allowing tiny extra powers of x.",
+  "scene": 19
+ },
+ {
+  "start": 455.817,
+  "end": 463.85966666666667,
+  "text": "That's why the length of the chain matters. If the rising cost grew like m squared instead, the best exponent here would be two thirds.",
+  "scene": 19
+ },
+ {
+  "start": 465.2833333333333,
+  "end": 471.21399999999994,
+  "text": "One last obstacle. The construction favors certain primes. We need a statement about all of them.",
+  "scene": 20
+ },
+ {
+  "start": 471.63399999999996,
+  "end": 478.80199999999996,
+  "text": "The original proof groups prime powers by remainders, then averages over shifts so every column gets equal time.",
+  "scene": 20
+ },
+ {
+  "start": 479.222,
+  "end": 484.70466666666664,
+  "text": "Two arithmetic tests remain. Think of them as signs. Multiply out the two factors.",
+  "scene": 20
+ },
+ {
+  "start": 485.12466666666666,
+  "end": 489.64733333333334,
+  "text": "The one counts everything. The other three terms give signed versions of our sum.",
+  "scene": 20
+ },
+ {
+  "start": 490.0673333333333,
+  "end": 497.6193333333333,
+  "text": "By choosing the two auxiliary primes carefully, the proof keeps all three corrections small. That gives the upper bound on G.",
+  "scene": 20
+ },
+ {
+  "start": 499.075,
+  "end": 503.42699999999996,
+  "text": "Back to the waves. Could a zero off the line hide behind cancellations?",
+  "scene": 21
+ },
+ {
+  "start": 503.847,
+  "end": 513.0416666666666,
+  "text": "A Mellin transform turns our remainder into a complex function. A zero of zeta in the strip becomes a pole, a point where that function blows up.",
+  "scene": 21
+ },
+ {
+  "start": 513.4616666666667,
+  "end": 520.331,
+  "text": "Taking high derivatives concentrates the integral's weight inside one of the long intervals where we control G.",
+  "scene": 21
+ },
+ {
+  "start": 521.7833333333334,
+  "end": 527.8420000000001,
+  "text": "Here's why an upper bound helps. Add a number to its absolute value. Everything negative disappears.",
+  "scene": 22
+ },
+ {
+  "start": 528.2620000000001,
+  "end": 536.7499166666668,
+  "text": "The triangle inequality applies that trick to the weighted integral. It bounds an oscillating term together with a nonoscillating one.",
+  "scene": 22
+ },
+ {
+  "start": 537.1699166666667,
+  "end": 542.6525833333334,
+  "text": "If a pole lay too far right, we could tune the frequency so one pole was uniquely closest.",
+  "scene": 22
+ },
+ {
+  "start": 543.0725833333333,
+  "end": 549.3019166666667,
+  "text": "Its contribution to high derivatives would then outgrow the bound. More distant poles couldn't cancel it.",
+  "scene": 22
+ },
+ {
+  "start": 550.7416666666668,
+  "end": 555.5203333333335,
+  "text": "So for every positive epsilon, there are no zeros to the right of this boundary.",
+  "scene": 23
+ },
+ {
+  "start": 555.9403333333335,
+  "end": 562.5241250000001,
+  "text": "Let epsilon shrink. The functional equation reflects zeros across the middle, ruling out the left side too.",
+  "scene": 23
+ },
+ {
+  "start": 562.9441250000001,
+  "end": 564.7507916666667,
+  "text": "That leaves exactly one line.",
+  "scene": 23
+ },
+ {
+  "start": 566.2000000000002,
+  "end": 570.4240000000002,
+  "text": "We started with seven and eleven hiding inside a binomial coefficient.",
+  "scene": 24
+ },
+ {
+  "start": 570.8440000000002,
+  "end": 575.0040000000001,
+  "text": "In Alpöge's proof, a chain of theta lifts plays the part of that integer.",
+  "scene": 24
+ },
+ {
+  "start": 575.4240000000001,
+  "end": 583.0613333333334,
+  "text": "And the same one half appears twice. Once in the best length of the chain, and once in the location of every nontrivial zero.",
+  "scene": 24
+ }
+]

@@ -1,0 +1,120 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,mathpazo}
+\usepackage[scaled=.91]{helvet}
+\usepackage[margin=19mm,top=49mm,bottom=22mm]{geometry}
+\usepackage{microtype,tikz,ragged2e}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{08121E}
+\definecolor{navy}{HTML}{132B43}
+\definecolor{grey}{HTML}{445F74}
+\definecolor{teal}{HTML}{006E68}
+\definecolor{aqua}{HTML}{55E4CF}
+\definecolor{gold}{HTML}{FFD073}
+\definecolor{light}{HTML}{A8BACE}
+\definecolor{mint}{HTML}{E9F7F4}
+\definecolor{rulec}{HTML}{BCD2D7}
+\definecolor{paper}{HTML}{F7F4E9}
+\hypersetup{colorlinks=true,urlcolor=teal,pdftitle={Why one half?},pdfsubject={A visual account of the argument attributed to Levent Alpöge and Claude},pdfdisplaydoctitle=true}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\newcommand{\mast}[3]{%
+\begin{tikzpicture}[remember picture,overlay]
+  \fill[ink] (current page.north west) rectangle ([yshift=-42mm]current page.north east);
+  \draw[aqua,line width=1.1pt] ([xshift=19mm,yshift=-9.8mm]current page.north west) -- ++(7mm,0);
+  \node[anchor=west,inner sep=0pt,text=aqua,font=\sffamily\bfseries\fontsize{8}{9}\selectfont] at ([xshift=29mm,yshift=-9.8mm]current page.north west) {\textls[115]{#1}};
+  \node[anchor=west,inner sep=0pt,text=paper,font=\fontsize{30}{30}\selectfont\bfseries] at ([xshift=18.7mm,yshift=-21.4mm]current page.north west) {#2};
+  \node[anchor=west,inner sep=0pt,text=paper,font=\fontsize{12.4}{14}\selectfont] at ([xshift=19mm,yshift=-33.1mm]current page.north west) {#3};
+  \begin{scope}[shift={([xshift=-37mm,yshift=-21mm]current page.north east)},x=5mm,y=5mm]
+    \foreach \i in {-3,...,3}{\foreach \j in {-3,...,3}{
+      \fill[light!42!ink] (\i,\j) circle [radius=0.98pt];
+    }}
+    \draw[aqua!24!ink,line width=.45pt] (0,0) circle [radius=5mm] (0,0) circle [radius=7.071mm] (0,0) circle [radius=10mm];
+    \draw[aqua,line width=.79pt] (0,0) circle [radius=11.18034mm];
+    \foreach \i in {-1,1}{\foreach \j in {-2,2}{
+      \fill[gold] (\i,\j) circle[radius=1.82pt] (\j,\i) circle[radius=1.82pt];
+    }}
+  \end{scope}
+  \draw[rulec,line width=.55pt] ([xshift=19mm,yshift=15mm]current page.south west) -- ([xshift=-19mm,yshift=15mm]current page.south east);
+  \node[anchor=west,inner sep=0pt,text=grey,font=\sffamily\fontsize{8.3}{10}\selectfont] at ([xshift=19mm,yshift=9.5mm]current page.south west) {\textbf{Why one half?}\quad\textcolor{teal}{/}\quad Film companion};
+  \node[anchor=east,inner sep=0pt,text=grey,font=\sffamily\fontsize{8.3}{10}\selectfont] at ([xshift=-19mm,yshift=9.5mm]current page.south east) {\textcolor{teal}{\textbf{0\thepage}}\hspace{1.5mm}/\hspace{1.5mm}02};
+\end{tikzpicture}%
+}
+\newcommand{\heading}[2]{\par\noindent
+{\sffamily\bfseries\color{teal}\fontsize{10}{12}\selectfont #1}\hspace{2.8mm}%
+{\color{ink}\fontsize{15.5}{18}\selectfont\bfseries #2}\par\nobreak\vspace{3pt}}
+\newcommand{\body}{\color{navy}\fontsize{11}{14.1}\selectfont\RaggedRight\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}\setlength{\abovedisplayshortskip}{3pt}\setlength{\belowdisplayshortskip}{4pt}}
+\newcommand{\callout}[1]{\par\noindent{\setlength{\fboxsep}{10pt}\colorbox{mint}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\body #1}}}\par}
+\newcommand{\lead}[1]{{\bfseries\color{teal}#1}}
+\newcommand{\link}[2]{\href{#1}{\textbf{#2}}}
+\newcommand{\refline}[2]{\par\vspace{5pt}\noindent\hung{#1}{#2}\par}
+\newcommand{\hung}[2]{\begin{minipage}[t]{.18\linewidth}\raggedright\sffamily\small\bfseries\color{teal}#1\end{minipage}\begin{minipage}[t]{.82\linewidth}\body #2\end{minipage}}
+\begin{document}
+\body
+\mast{PERSONAL EXPERIMENT   /   100\% AI-GENERATED   /   UNVERIFIED}{Why one half?}{A visual account of the argument attributed to Levent Alpöge and Claude}%
+\textbf{Disclaimer.} I have not independently verified any claims or results. I make no claim that the Riemann hypothesis has been proved.\par\smallskip
+\textbf{The hypothesis.} Every zero of $\zeta(s)$ in the strip $0<\operatorname{Re}s<1$ has real part $\tfrac12$.
+Why should the exponent in a prime count tell us where these zeros lie?
+\vfill
+\heading{01}{How divisibility bounds a prime sum}
+Both 7 and 11 divide $\binom{12}{6}=924$. More generally, every prime $n<p\le 2n$ occurs in $(2n)!$ and none occurs in $n!$. There are $4^n$ subsets of $2n$ objects in total, so
+\[
+ \prod_{n<p\le 2n}p\ \le\ \binom{2n}{n}\ \le\ 4^n
+ \qquad\Longrightarrow\qquad
+ \sum_{n<p\le 2n}\log p\ \le\ n\log 4.
+\]
+Set $\Lambda(p^h)=\log p$ for primes $p$ and integers $h\ge1$, and $0$ otherwise. With $u_+=\max(u,0)$ and Euler's constant $\gamma$, the error after removing the smooth growth is
+\[
+ G(x)=\underbrace{\sum_{n\ge1}\Lambda(n)\bigl(x/n-1\bigr)_+}_{\displaystyle S(x)}
+       -x\log x+(1+\gamma)x .
+\]
+\vfill
+\heading{02}{Why chain the theta lifts?}
+\lead{A model.} If $m$ integer matrices each have a common factor $p$ in their entries, their product has a factor $p^m$. The proof chains together maps called theta lifts. Derivatives of special theta functions force prime factors into their entries. For derivative order $a$ and weight $w>0$, set $x=a/w$. Before rounding, a typical contribution has the form
+\[
+ \bigl(a/p^h-w\bigr)_+=w\bigl(x/p^h-1\bigr)_+ .
+\]
+\lead{The hard step.} The formal proof compares this divisibility with the sizes of maps and volumes of lattices. It controls denominators and shows that the images span enough independent directions. Dividing by $m$ leaves an endpoint cost of order $x/m$ and a cumulative cost of order $m$.
+\[
+ \text{The costs balance when}\qquad
+ \frac{x}{m}=m\quad\Longleftrightarrow\quad m=\sqrt{x}.
+\]
+To recover $G$, the proof averages over residue classes and bounds three signed sums. The resulting estimate meets the condition below for every $\tfrac12<\theta<1$.
+\vfill
+\callout{\lead{The one-sided criterion.} Fix $0<\theta<1$. If $G(x)\le x^\theta$ for every $x\in [Y,Y^{3/2}]$ for arbitrarily large $Y$, then $\zeta(s)$ has no zero with $\operatorname{Re}s>\theta$.}
+\vfill
+\heading{03}{Why a zero cannot hide}
+For $\operatorname{Re}s>1$, integrating each ramp gives the Mellin transform
+\[
+ \int_1^\infty G(x)x^{-s-1}\,dx
+ = -\frac{\zeta'(s)}{s(s-1)\zeta(s)}-\frac{1}{(s-1)^2}+\frac{1+\gamma}{s-1}.
+\]
+After continuation, each zero in the strip gives a pole. High derivatives add powers of $\log x$ that focus the integral on one interval. A pole to the right of $\theta$ could be isolated as the nearest pole to a suitable center, forcing growth beyond the bound. Let $\theta$ decrease to $\tfrac12$. Symmetry under $s\mapsto 1-\overline{s}$ rules out zeros on the left as well.
+\newpage
+\body
+\mast{FURTHER READING}{Reading the proof}{A path through the November 2026 argument}%
+The film describes the zeta case of the November argument. The \lead{teal links} point to the statements and the checks reported by their authors. I have not independently verified them.
+\vfill
+\heading{01}{Start with the original argument}
+In his \link{https://alpo.ge/remark.pdf}{November 20 announcement}, Levent Alpöge describes how he and Claude adapted an idea from Stepanov's method. Read page 1 for the question about multiplicity and pages 3--4 for the sequence of discoveries.
+\par\vspace{5pt}
+The closest companion to the film is \href{https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/zeta-paper_v2.pdf}{\textbf{\emph{The Alpöge--Claude proof of the Riemann hypothesis explained for the Riemann zeta function}}}. Michael O. Rubinstein of Waterloo organized this AI-assisted guide with Claude, Codex and Gemini. The links below use version 2, revised December 9.
+\par\vspace{5pt}
+\refline{\href{https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/zeta-paper_v2.pdf\#page=5}{pp.\ 5--10}}{\textbf{Primes and ramps.} Sections I.1--I.3 derive $G(x)$, explore the limitation of factorials and introduce the lemniscate sine.}
+\refline{\href{https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/zeta-paper_v2.pdf\#page=15}{pp.\ 15--21}}{\textbf{The square root.} Sections I.5--I.8 connect the residue classes, theta lifts and error terms. Equation (I.35) on page 21 gives all four costs.}
+\refline{\href{https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/zeta-paper_v2.pdf\#page=30}{pp.\ 30--32}}{\textbf{The interval argument.} Part II, §1 proves the one-sided criterion. In (II.3), the identity $|g|+g=2\max(g,0)$ explains how an upper bound can suffice.}
+\refline{\href{https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/zeta-paper_v2.pdf\#page=193}{pp.\ 193--222}}{\textbf{The main inequality.} Section III.11 lists the inputs used to prove (M). The guide quotes (M) from the formal Lean development.}
+\vfill
+\heading{02}{Check the theorem and its verification}
+The \link{https://github.com/leanprover-community/riemann-hypothesis/tree/original/src}{original Lean source} includes \link{https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Statements.lean}{Statements.lean}, which spells out the claims, and \link{https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Main.lean}{Main.lean}, which states the final results. For the high derivatives in the last scene, see \link{https://github.com/leanprover-community/riemann-hypothesis/blob/original/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/landauWindow.lean}{landauWindow.lean}.
+\par\vspace{5pt}
+On November 21, the \link{https://leanprover-community.github.io/blog/posts/riemann-hypothesis/}{Lean FRO and the Mathlib Initiative} reported that independent tools matched the theorem to Mathlib's Riemann hypothesis and checked the proof. \link{https://math.mit.edu/~drew/grh/}{Andrew Sutherland's MIT records} document the rebuild, axioms and independent proof checkers.
+\vfill
+\heading{03}{Compare the shorter proof}
+On November 25, Luke Sernau and colleagues released a \link{https://github.com/lsernau/grh-lean}{shorter formal proof}. The first proof uses two auxiliary primes and long intervals. The rewrite uses a new weighted sum with one auxiliary prime and a different final argument about zeros.
+\par\vspace{5pt}
+See Rubinstein's \href{https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/rh-outline.pdf}{\textbf{\emph{An outline of the shortened proof of the Riemann hypothesis}}} (v1.5.15). Sections 5--10 of this December 11 outline explain divisibility and volume. Appendix A works through numerical examples. The \link{https://github.com/leanprover-community/riemann-hypothesis/blob/main/GUIDE.md}{Lean reading guide} maps those ideas to the code.
+\vfill
+\callout{\lead{Visual inspiration.} Grant Sanderson's \link{https://www.3blue1brown.com/lessons/zeta}{3Blue1Brown lesson on the zeta function} shows how a complex input moves through $\zeta$. The eight gold dots above solve $a^2+b^2=5$ in integers. That count gives the coefficient of $q^5$ in the square lattice's theta series.}
+\end{document}

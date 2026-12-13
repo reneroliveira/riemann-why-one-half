@@ -1,0 +1,731 @@
+[
+  {
+    "text": "How many ways can you choose six people from a group of twelve?",
+    "phonemes": "hˌaʊ mˈɛni wˈeɪz kæn juː tʃˈuːz sˈɪks pˈiːpəl fɹʌm ɐ ɡɹˈuːp ʌv twˈɛlv?",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "000.wav",
+    "duration": 3.1146666666666665
+  },
+  {
+    "text": "Nine hundred and twenty-four. Now here's a stranger question.",
+    "phonemes": "nˈaɪn hˈʌndɹɪd ænd twˈɛntifˈɔːɹ. nˈaʊ hˈɪɹz ɐ stɹˈeɪndʒɚ kwˈɛstʃən.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "001.wav",
+    "duration": 3.541333333333333
+  },
+  {
+    "text": "Why does that answer have to be divisible by both seven and eleven?",
+    "phonemes": "wˌaɪ dˈʌz ðæt ˈænsɚ hæv təbi dᵻvˈɪzᵻbəl baɪ bˈoʊθ sˈɛvən ænd ᵻlˈɛvən?",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "002.wav",
+    "duration": 3.9662916666666668
+  },
+  {
+    "text": "Write twelve choose six as a fraction of factorials.",
+    "phonemes": "ɹˈaɪt twˈɛlv tʃˈuːz sˈɪks æz ɐ fɹˈækʃən ʌv fæktˈɔːɹɪəlz.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "003.wav",
+    "duration": 3.072
+  },
+  {
+    "text": "Seven and eleven both appear upstairs. Neither can appear downstairs.",
+    "phonemes": "sˈɛvən ænd ᵻlˈɛvən bˈoʊθ ɐpˈɪɹ ʌpstˈɛɹz. nˈiːðɚ kæn ɐpˈɪɹ dˈaʊnstɛɹz.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "004.wav",
+    "duration": 4.074666666666666
+  },
+  {
+    "text": "So their product divides our answer.",
+    "phonemes": "sˌoʊ ðɛɹ pɹˈɑːdʌkt dᵻvˈaɪdz ˌaʊɚɹ ˈænsɚ.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "005.wav",
+    "duration": 2.0759583333333333
+  },
+  {
+    "text": "And choosing exactly six people gives fewer possibilities than choosing any subset at all.",
+    "phonemes": "ænd tʃˈuːzɪŋ ɛɡzˈæktli sˈɪks pˈiːpəl ɡˈɪvz fjˈuːɚ pˌɑːsəbˈɪlᵻɾiz ðɐn tʃˈuːzɪŋ ˌɛni sˈʌbsɛt æɾ ˈɔːl.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "006.wav",
+    "duration": 5.482666666666667
+  },
+  {
+    "text": "Now double any positive integer, n. Every prime between n and twice n survives the same cancellation.",
+    "phonemes": "nˈaʊ dˈʌbəl ˌɛni pˈɑːzᵻtˌɪv ˈɪntɪdʒɚ, ˈɛn. ˈɛvɹi pɹˈaɪm bᵻtwˌiːn ˈɛn ænd twˈaɪs ˈɛn sɚvˈaɪvz ðə sˈeɪm kˌænsɪlˈeɪʃən.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "007.wav",
+    "duration": 7.210666666666667
+  },
+  {
+    "text": "Their product fits under four to the power n.",
+    "phonemes": "ðɛɹ pɹˈɑːdʌkt fˈɪts ˌʌndɚ fˈɔːɹ tə ðə pˈaʊɚɹ ˈɛn.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "008.wav",
+    "duration": 2.385125
+  },
+  {
+    "text": "Take logarithms, and a product becomes a sum. We've bounded a count of primes, weighted by their logarithms, just by measuring one integer.",
+    "phonemes": "tˈeɪk lˈɑːɡɚɹˌɪθəmz, ænd ɐ pɹˈɑːdʌkt bɪkˌʌmz ɐ sˈʌm. wiːv bˈaʊndᵻd ɐ kˈaʊnt ʌv pɹˈaɪmz, wˈeɪɾᵻd baɪ ðɛɹ lˈɑːɡɚɹˌɪθəmz, dʒˈʌst baɪ mˈɛʒɚɹɪŋ wˈʌn ˈɪntɪdʒɚ.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "009.wav",
+    "duration": 9.002666666666666
+  },
+  {
+    "text": "This little trick is a way into Levent Alpöge's first Riemann hypothesis proof, discovered with Claude.",
+    "phonemes": "ðɪs lˈɪɾəl tɹˈɪk ɪz ɐ wˈeɪ ˌɪntʊ lɛvˈɛnt ˌɑːlpˈɜːɡɛz fˈɜːst ɹˈiːmən haɪpˈɑːθəsˌɪs pɹˈuːf, dɪskˈʌvɚd wɪð klˈɔːd.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "010.wav",
+    "duration": 6.330541666666667
+  },
+  {
+    "text": "The Lean and Mathlib teams verified the formal proof in November of twenty twenty-six.",
+    "phonemes": "ðə lˈiːn ænd mˈæθlɪb tˈiːmz vˈɛɹᵻfˌaɪd ðə fˈɔːɹməl pɹˈuːf ɪn noʊvˈɛmbɚɹ ʌv twˈɛnti twˈɛntisˈɪks.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "011.wav",
+    "duration": 5.524666666666667
+  },
+  {
+    "text": "We'll follow Michael Rubinstein's guide to the zeta case, and see why a square root turns up in the middle of the argument.",
+    "phonemes": "wiːl fˈɑːloʊ mˈaɪkəl ɹˈuːbɪnstˌaɪnz ɡˈaɪd tə ðə zˈeɪɾə kˈeɪs, ænd sˈiː wˌaɪ ɐ skwˈɛɹ ɹˈuːt tˈɜːnz ˌʌp ɪnðə mˈɪdəl ʌvðɪ ˈɑːɹɡjuːmənt.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "012.wav",
+    "duration": 6.656
+  },
+  {
+    "text": "Here's the Riemann zeta function. Start by adding inverse powers of the positive integers.",
+    "phonemes": "hˈɪɹz ðə ɹˈiːmən zˈeɪɾə fˈʌŋkʃən. stˈɑːɹt baɪ ˈædɪŋ ɪnvˈɜːs pˈaʊɚz ʌvðə pˈɑːzᵻtˌɪv ˈɪntɪdʒɚz.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "013.wav",
+    "duration": 5.696
+  },
+  {
+    "text": "To the right of one, unique factorization lets us rewrite the sum as a product over primes.",
+    "phonemes": "tə ðə ɹˈaɪt ʌv wˌʌn, juːnˈiːk fˌæktɚɹᵻzˈeɪʃən lˈɛts ˌʌs ɹᵻɹˈaɪt ðə sˈʌm æz ɐ pɹˈɑːdʌkt ˌoʊvɚ pɹˈaɪmz.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "014.wav",
+    "duration": 5.546666666666667
+  },
+  {
+    "text": "Expand those factors. For instance, the term for twelve comes from two squared, times three. It appears exactly once.",
+    "phonemes": "ɛkspˈænd ðoʊz fˈæktɚz. fɔːɹ ˈɪnstəns, ðə tˈɜːm fɔːɹ twˈɛlv kˈʌmz fɹʌm tˈuː skwˈɛɹd, tˈaɪmz θɹˈiː. ɪɾ ɐpˈɪɹz ɛɡzˈæktli wˈʌns.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "015.wav",
+    "duration": 7.424
+  },
+  {
+    "text": "Analytic continuation extends zeta into this strip, where the original series no longer converges.",
+    "phonemes": "ˌænɐlˈɪɾɪk kəntˌɪnjuːˈeɪʃən ɛkstˈɛndz zˈeɪɾə ˌɪntʊ ðɪs stɹˈɪp, wˌɛɹ ðɪ ɚɹˈɪdʒɪnəl sˈɪɹiz nˌoʊ lˈɑːŋɡɚ kənvˈɜːdʒᵻz.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "016.wav",
+    "duration": 6.250666666666667
+  },
+  {
+    "text": "Slide up the middle line. On the right, we're tracing the actual output of zeta.",
+    "phonemes": "slˈaɪd ˌʌp ðə mˈɪdəl lˈaɪn. ɔnðə ɹˈaɪt, wɪɹ tɹˈeɪsɪŋ ðɪ ˈæktʃuːəl ˈaʊtpʊt ʌv zˈeɪɾə.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "017.wav",
+    "duration": 4.693333333333333
+  },
+  {
+    "text": "Watch it pass through zero. That's the first positive height where this happens.",
+    "phonemes": "wˈɑːtʃ ɪt pˈæs θɹuː zˈiəɹoʊ. ðæts ðə fˈɜːst pˈɑːzᵻtˌɪv hˈaɪt wˌɛɹ ðɪs hˈæpənz.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "018.wav",
+    "duration": 4.309333333333333
+  },
+  {
+    "text": "The Riemann hypothesis says every zero in the strip has real part one half.",
+    "phonemes": "ðə ɹˈiːmən haɪpˈɑːθəsˌɪs sˈɛz ˈɛvɹi zˈiəɹoʊ ɪnðə stɹˈɪp hɐz ɹˈiːəl pˈɑːɹt wˈʌn hˈæf.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "019.wav",
+    "duration": 4.693333333333333
+  },
+  {
+    "text": "How could counting primes pin those dots to a line?",
+    "phonemes": "hˌaʊ kʊd kˈaʊntɪŋ pɹˈaɪmz pˈɪn ðoʊz dˈɑːts tʊ ɐ lˈaɪn?",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "020.wav",
+    "duration": 2.6625
+  },
+  {
+    "text": "Start with a row of integers. Keep the primes, and also their powers.",
+    "phonemes": "stˈɑːɹt wɪð ɐ ɹˈoʊ ʌv ˈɪntɪdʒɚz. kˈiːp ðə pɹˈaɪmz, ænd ˈɔːlsoʊ ðɛɹ pˈaʊɚz.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "021.wav",
+    "duration": 4.288
+  },
+  {
+    "text": "Four and eight each get the weight log two. Nine gets log three. Six gets nothing.",
+    "phonemes": "fˈɔːɹ ænd ˈeɪt ˈiːtʃ ɡɛt ðə wˈeɪt lˈɔɡ tˈuː. nˈaɪn ɡˈɛts lˈɔɡ θɹˈiː. sˈɪks ɡˈɛts nˈʌθɪŋ.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "022.wav",
+    "duration": 4.992
+  },
+  {
+    "text": "These are the weights that appear when you take the logarithmic derivative of the prime product, with a minus sign.",
+    "phonemes": "ðiːz ɑːɹ ðə wˈeɪts ðæt ɐpˈɪɹ wɛn juː tˈeɪk ðə lˌɑːɡɚɹˈɪθmɪk dᵻɹˈɪvətˌɪv ʌvðə pɹˈaɪm pɹˈɑːdʌkt, wɪð ɐ mˈaɪnəs sˈaɪn.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "023.wav",
+    "duration": 6.250666666666667
+  },
+  {
+    "text": "Now slide a cutoff, x, to the right. Each weight switches on as the cutoff passes it.",
+    "phonemes": "nˈaʊ slˈaɪd ɐ kˈʌɾɑːf, ˈɛks, tə ðə ɹˈaɪt. ˈiːtʃ wˈeɪt swˈɪtʃᵻz ˌɔn æz ðə kˈʌɾɑːf pˈæsᵻz ɪt.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "024.wav",
+    "duration": 5.248
+  },
+  {
+    "text": "Watch five. At five, its contribution is zero. At ten, it's log five. At fifteen, twice that.",
+    "phonemes": "wˈɑːtʃ fˈaɪv. æt fˈaɪv, ɪts kˌɑːntɹɪbjˈuːʃən ɪz zˈiəɹoʊ. æt tˈɛn, ɪts lˈɔɡ fˈaɪv. æt fˈɪftiːn, twˈaɪs ðˈæt.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "025.wav",
+    "duration": 6.502166666666667
+  },
+  {
+    "text": "Every prime power draws a ramp like this. Add all the ramps, and call the result S of x.",
+    "phonemes": "ˈɛvɹi pɹˈaɪm pˈaʊɚ dɹˈɔːz ɐ ɹˈæmp lˈaɪk ðˈɪs. ˈæd ˈɔːl ðə ɹˈæmps, ænd kˈɔːl ðə ɹɪzˈʌlt ˈɛs ʌv ˈɛks.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "026.wav",
+    "duration": 5.525333333333333
+  },
+  {
+    "text": "Most of that growth is predictable. Subtract this smooth curve, where gamma is Euler's constant.",
+    "phonemes": "mˈoʊst əv ðæt ɡɹˈoʊθ ɪz pɹɪdˈɪktəbəl. sʌbtɹˈækt ðɪs smˈuːð kˈɜːv, wˌɛɹ ɡˈæmə ɪz ˈɔɪlɚz kˈɑːnstənt.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "027.wav",
+    "duration": 5.824
+  },
+  {
+    "text": "Call the tiny leftover G. Let's magnify it.",
+    "phonemes": "kˈɔːl ðə tˈaɪni lˈɛftoʊvɚ dʒˈiː. lˈɛts mˈæɡnᵻfˌaɪ ɪt.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "028.wav",
+    "duration": 3.008
+  },
+  {
+    "text": "Here's the surprise. We can draw almost the same wiggles using just the first few pairs of zeta zeros.",
+    "phonemes": "hˈɪɹz ðə sɚpɹˈaɪz. wiː kæn dɹˈɔː ˈɔːlmoʊst ðə sˈeɪm wˈɪɡəlz jˈuːzɪŋ dʒˈʌst ðə fˈɜːst fjˈuː pˈɛɹz ʌv zˈeɪɾə zˈiəɹoʊz.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "029.wav",
+    "duration": 6.272
+  },
+  {
+    "text": "As more pairs join in, see how the gold trace picks up the finer bends of the blue one.",
+    "phonemes": "æz mˈɔːɹ pˈɛɹz dʒˈɔɪn ˈɪn, sˈiː hˌaʊ ðə ɡˈoʊld tɹˈeɪs pˈɪks ˌʌp ðə fˈaɪnɚ bˈɛndz ʌvðə blˈuː wˌʌn.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "030.wav",
+    "duration": 4.949333333333334
+  },
+  {
+    "text": "Why does this work? In the explicit formula, a zero contributes a constant times x raised to that complex zero.",
+    "phonemes": "wˌaɪ dˈʌz ðɪs wˈɜːk? ɪnðɪ ɛksplˈɪsɪt fˈɔːɹmjʊlə, ɐ zˈiəɹoʊ kəntɹˈɪbjuːts ɐ kˈɑːnstənt tˈaɪmz ˈɛks ɹˈeɪzd tə ðæt kˈɑːmplɛks zˈiəɹoʊ.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "031.wav",
+    "duration": 7.316
+  },
+  {
+    "text": "Write the zero as beta plus i times t. The imaginary part sets the rhythm on a logarithmic axis.",
+    "phonemes": "ɹˈaɪt ðə zˈiəɹoʊ æz bˈeɪɾə plˈʌs ˈaɪ tˈaɪmz tˈiː. ðɪ ɪmˈædʒɪnˌɛɹi pˈɑːɹt sˈɛts ðə ɹˈɪðəm ˌɔn ɐ lˌɑːɡɚɹˈɪθmɪk ˈæksɪs.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "032.wav",
+    "duration": 6.826666666666667
+  },
+  {
+    "text": "The real part sets the size. Change beta from one half to three quarters, and watch the peaks grow faster.",
+    "phonemes": "ðə ɹˈiːəl pˈɑːɹt sˈɛts ðə sˈaɪz. tʃˈeɪndʒ bˈeɪɾə fɹʌm wˈʌn hˈæf tə θɹˈiː kwˈɔːɹɾɚz, ænd wˈɑːtʃ ðə pˈiːks ɡɹˈoʊ fˈæstɚ.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "033.wav",
+    "duration": 6.536875
+  },
+  {
+    "text": "But waves can cancel. We'll come back to how the proof gets around that.",
+    "phonemes": "bˌʌt wˈeɪvz kæn kˈænsəl. wiːl kˈʌm bˈæk tə hˌaʊ ðə pɹˈuːf ɡˈɛts ɚɹˈaʊnd ðˈæt.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "034.wav",
+    "duration": 3.968
+  },
+  {
+    "text": "Here's the target. Keep G below x to the one half plus epsilon, for every positive epsilon.",
+    "phonemes": "hˈɪɹz ðə tˈɑːɹɡɪt. kˈiːp dʒˈiː bᵻlˌoʊ ˈɛks tə ðə wˈʌn hˈæf plˈʌs ˈɛpsɪlˌɑːn, fɔːɹ ˈɛvɹi pˈɑːzᵻtˌɪv ˈɛpsɪlˌɑːn.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "035.wav",
+    "duration": 6.357333333333333
+  },
+  {
+    "text": "The proof only needs this on certain long intervals, arbitrarily far out. And it only needs an upper bound.",
+    "phonemes": "ðə pɹˈuːf ˈoʊnli nˈiːdz ðɪs ˌɔn sˈɜːʔn lˈɔŋ ˈɪntɚvəlz, ˌɑːɹbɪtɹˈɛɹᵻli fˈɑːɹ ˈaʊt. ænd ɪɾ ˈoʊnli nˈiːdz ɐn ˌʌpɚ bˈaʊnd.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "036.wav",
+    "duration": 6.485333333333333
+  },
+  {
+    "text": "That's exactly the direction our old divisibility trick gives us. We just need much finer control than a binomial coefficient can offer.",
+    "phonemes": "ðæts ɛɡzˈæktli ðə dᵻɹˈɛkʃən ˌaʊɚɹ ˈoʊld dᵻvˌɪzᵻbˈɪlᵻɾi tɹˈɪk ɡˈɪvz ˌʌs. wiː dʒˈʌst nˈiːd mˈʌtʃ fˈaɪnɚ kəntɹˈoʊl ðˌænə baɪnˈoʊmɪəl kˌoʊɪfˈɪʃənt kæn ˈɔfɚ.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "037.wav",
+    "duration": 8.441333333333333
+  },
+  {
+    "text": "To see the new idea, try counting the roots of a nonzero polynomial.",
+    "phonemes": "tə sˈiː ðə nˈuː aɪdˈiə, tɹˈaɪ kˈaʊntɪŋ ðə ɹˈuːts əvə nˌɑːnzˈiəɹoʊ pˌɑːlɪnˈoʊmɪəl.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "038.wav",
+    "duration": 4.373333333333333
+  },
+  {
+    "text": "If each root occurs three times, then three roots already use up nine degrees.",
+    "phonemes": "ɪf ˈiːtʃ ɹˈuːt əkˈɜːz θɹˈiː tˈaɪmz, ðˈɛn θɹˈiː ɹˈuːts ɔːlɹˌɛdi jˈuːz ˌʌp nˈaɪn dᵻɡɹˈiːz.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "039.wav",
+    "duration": 4.48
+  },
+  {
+    "text": "In general, divide the degree by the multiplicity to bound the number of distinct roots.",
+    "phonemes": "ɪn dʒˈɛnɚɹəl, dᵻvˈaɪd ðə dᵻɡɹˈiː baɪ ðə mˌʌltɪplˈɪsᵻɾi tə bˈaʊnd ðə nˈʌmbɚɹ ʌv dɪstˈɪŋkt ɹˈuːts.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "040.wav",
+    "duration": 5.226666666666667
+  },
+  {
+    "text": "Stepanov used this idea to count points on curves over finite fields. What could play the role of multiplicity for primes?",
+    "phonemes": "stɛpˈɑːnɔːf jˈuːzd ðɪs aɪdˈiə tə kˈaʊnt pˈɔɪnts ˌɔn kˈɜːvz ˌoʊvɚ fˈaɪnaɪt fˈiːldz. wˌʌt kʊd plˈeɪ ðə ɹˈoʊl ʌv mˌʌltɪplˈɪsᵻɾi fɔːɹ pɹˈaɪmz?",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "041.wav",
+    "duration": 7.914666666666666
+  },
+  {
+    "text": "Think of repeated factors. If three divides every entry of one integer matrix, and also every entry of another, what happens when we multiply them?",
+    "phonemes": "θˈɪŋk ʌv ɹᵻpˈiːɾᵻd fˈæktɚz. ɪf θɹˈiː dᵻvˈaɪdz ˈɛvɹi ˈɛntɹi ʌv wˈʌn ˈɪntɪdʒɚ mˈeɪtɹɪks, ænd ˈɔːlsoʊ ˈɛvɹi ˈɛntɹi ʌv ɐnˈʌðɚ, wˌʌt hˈæpənz wɛn wiː mˌʌltɪplˈaɪ ðˌɛm?",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "042.wav",
+    "duration": 9.039583333333333
+  },
+  {
+    "text": "Every entry of the product is a sum of multiples of nine.",
+    "phonemes": "ˈɛvɹi ˈɛntɹi ʌvðə pɹˈɑːdʌkt ɪz ɐ sˈʌm ʌv mˌʌltɪpəlz ʌv nˈaɪn.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "043.wav",
+    "duration": 3.3066666666666666
+  },
+  {
+    "text": "Multiply by a third such matrix, and you get a factor of twenty-seven. The exponents add up, one step at a time.",
+    "phonemes": "mˌʌltɪplˈaɪ baɪ ɐ θˈɜːd sˈʌtʃ mˈeɪtɹɪks, ænd juː ɡɛt ɐ fˈæktɚɹ ʌv twˈɛntisˈɛvən. ðɪ ɛkspˈoʊnənts ˈæd ˈʌp, wˈʌn stˈɛp æɾə tˈaɪm.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "044.wav",
+    "duration": 7.337291666666666
+  },
+  {
+    "text": "So what matrices could possibly know about primes?",
+    "phonemes": "sˌoʊ wʌt mˈeɪtɹɪsˌiːz kʊd pˈɑːsᵻbli nˈoʊ ɐbˌaʊt pɹˈaɪmz?",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "045.wav",
+    "duration": 2.752
+  },
+  {
+    "text": "Start with a square lattice. Count the dots on each circle by its squared radius.",
+    "phonemes": "stˈɑːɹt wɪð ɐ skwˈɛɹ lˈæɾɪs. kˈaʊnt ðə dˈɑːts ˌɔn ˈiːtʃ sˈɜːkəl baɪ ɪts skwˈɛɹd ɹˈeɪdɪəs.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "046.wav",
+    "duration": 4.501333333333333
+  },
+  {
+    "text": "At one there are four. At two, another four. At three, none. And at five, eight.",
+    "phonemes": "æt wˈʌn ðɛɹˌɑːɹ fˈɔːɹ. æt tˈuː, ɐnˈʌðɚ fˈɔːɹ. æt θɹˈiː, nˈʌn. ænd æt fˈaɪv, ˈeɪt.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "047.wav",
+    "duration": 4.610875
+  },
+  {
+    "text": "Store those counts as coefficients of a power series. This is a theta series.",
+    "phonemes": "stˈɔːɹ ðoʊz kˈaʊnts æz kˌoʊɪfˈɪʃənts əvə pˈaʊɚ sˈɪɹiz. ðɪs ɪz ɐ θˈeɪɾə sˈɪɹiz.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "048.wav",
+    "duration": 4.608
+  },
+  {
+    "text": "It has two useful faces. Its coefficients count things, and for a fixed input between zero and one, its terms decay like a Gaussian.",
+    "phonemes": "ɪt hɐz tˈuː jˈuːsfəl fˈeɪsᵻz. ɪts kˌoʊɪfˈɪʃənts kˈaʊnt θˈɪŋz, ænd fɚɹə fˈɪkst ˈɪnpʊt bᵻtwˌiːn zˈiəɹoʊ ænd wˌʌn, ɪts tˈɜːmz dᵻkˈeɪ lˈaɪk ɐ ɡˈaʊʃən.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "049.wav",
+    "duration": 8.746666666666666
+  },
+  {
+    "text": "A theta lift uses a theta function to turn one function into another.",
+    "phonemes": "ɐ θˈeɪɾə lˈɪft jˈuːsᵻz ɐ θˈeɪɾə fˈʌŋkʃən tə tˈɜːn wˈʌn fˈʌŋkʃən ˌɪntʊ ɐnˈʌðɚ.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "050.wav",
+    "duration": 4.501333333333333
+  },
+  {
+    "text": "In a finite version, picture a matrix. Each entry uses derivatives of a special theta series attached to a pair of lattices.",
+    "phonemes": "ɪn ɐ fˈaɪnaɪt vˈɜːʒən, pˈɪktʃɚɹ ɐ mˈeɪtɹɪks. ˈiːtʃ ˈɛntɹi jˈuːsᵻz dᵻɹˈɪvətˌɪvz əvə spˈɛʃəl θˈeɪɾə sˈɪɹiz ɐtˈætʃt tʊ ɐ pˈɛɹ ʌv lˈæɾɪsᵻz.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "051.wav",
+    "duration": 8.170666666666667
+  },
+  {
+    "text": "Here we actually differentiate functions. Their derivatives carry information about prime factors.",
+    "phonemes": "hˈɪɹ wiː ˈæktʃuːəli dˌɪfɚɹˈɛnʃɪˌeɪt fˈʌŋkʃənz. ðɛɹ dᵻɹˈɪvətˌɪvz kˈæɹi ˌɪnfɚmˈeɪʃən ɐbˌaʊt pɹˈaɪm fˈæktɚz.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "052.wav",
+    "duration": 5.738666666666667
+  },
+  {
+    "text": "Here's a smaller example from Rubinstein's guide. This cousin of sine is called the lemniscate sine.",
+    "phonemes": "hˈɪɹz ɐ smˈɔːlɚɹ ɛɡzˈæmpəl fɹʌm ɹˈuːbɪnstˌaɪnz ɡˈaɪd. ðɪs kˈʌzən ʌv sˈaɪn ɪz kˈɔːld ðə lˈɛmnɪskˌeɪt sˈaɪn.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "053.wav",
+    "duration": 6.1866666666666665
+  },
+  {
+    "text": "Its seventeenth derivative at zero is an integer. Look how many factors of three it contains.",
+    "phonemes": "ɪts sˈɛvəntˌiːnθ dᵻɹˈɪvətˌɪv æt zˈiəɹoʊ ɪz ɐn ˈɪntɪdʒɚ. lˈʊk hˌaʊ mˈɛni fˈæktɚz ʌv θɹˈiː ɪt kəntˈeɪnz.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "054.wav",
+    "duration": 5.589333333333333
+  },
+  {
+    "text": "Why three? In the Gaussian integers, five splits into two factors, while three stays prime. We call three inert.",
+    "phonemes": "wˌaɪ θɹˈiː? ɪnðə ɡˈaʊʃən ˈɪntɪdʒɚz, fˈaɪv splˈɪts ˌɪntʊ tˈuː fˈæktɚz, wˌaɪl θɹˈiː stˈeɪz pɹˈaɪm. wiː kˈɔːl θɹˈiː ɪnˈɜːt.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "055.wav",
+    "duration": 6.882958333333334
+  },
+  {
+    "text": "For these inert primes, there's a formula guaranteeing divisibility. For three, it predicts at least six copies. We get exactly six.",
+    "phonemes": "fɔːɹ ðiːz ɪnˈɜːt pɹˈaɪmz, ðɛɹz ɐ fˈɔːɹmjʊlə ɡˌæɹəntˈiːɪŋ dᵻvˌɪzᵻbˈɪlᵻɾi. fɔːɹ θɹˈiː, ɪt pɹɪdˈɪkts æt lˈiːst sˈɪks kˈɑːpɪz. wiː ɡɛt ɛɡzˈæktli sˈɪks.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "056.wav",
+    "duration": 8.618666666666666
+  },
+  {
+    "text": "The special theta lifts have a related guarantee. Here's the shape of one contribution, before rounding and other losses.",
+    "phonemes": "ðə spˈɛʃəl θˈeɪɾə lˈɪfts hæv ɐ ɹᵻlˈeɪɾᵻd ɡˌæɹəntˈiː. hˈɪɹz ðə ʃˈeɪp ʌv wˈʌn kˌɑːntɹɪbjˈuːʃən, bᵻfˌɔːɹ ɹˈaʊndɪŋ ænd ˈʌðɚ lˈɔsᵻz.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "057.wav",
+    "duration": 7.530666666666667
+  },
+  {
+    "text": "Take the derivative order, a, divide by a prime power, subtract a weight, and keep only the positive part.",
+    "phonemes": "tˈeɪk ðə dᵻɹˈɪvətˌɪv ˈɔːɹdɚ, ˈeɪ, dᵻvˈaɪd baɪ ɐ pɹˈaɪm pˈaʊɚ, sʌbtɹˈækt ɐ wˈeɪt, ænd kˈiːp ˈoʊnli ðə pˈɑːzᵻtˌɪv pˈɑːɹt.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "058.wav",
+    "duration": 6.762666666666667
+  },
+  {
+    "text": "Now pull out the weight. If x is a divided by that weight, there's our ramp again.",
+    "phonemes": "nˈaʊ pˈʊl ˈaʊt ðə wˈeɪt. ɪf ˈɛks ɪz ˈeɪ dᵻvˈaɪdᵻd baɪ ðæt wˈeɪt, ðɛɹz ˌaʊɚ ɹˈæmp ɐɡˈɛn.",
+    "voice": "af_heart",
+    "speed": 0.99,
+    "file": "059.wav",
+    "duration": 4.838291666666667,
+    "correction": "Spoken letter a, adjusted to original duration after synthesis."
+  },
+  {
+    "text": "And chaining the lifts lets the divisibility accumulate. This is the analogue of Stepanov's multiplicity.",
+    "phonemes": "ænd tʃˈeɪnɪŋ ðə lˈɪfts lˈɛts ðə dᵻvˌɪzᵻbˈɪlᵻɾi ɐkjˈuːmjʊlˌeɪt. ðɪs ɪz ðɪ ˈænəlˌɑːɡ ʌv stɛpˈɑːnɔːfs mˌʌltɪplˈɪsᵻɾi.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "060.wav",
+    "duration": 6.901916666666667
+  },
+  {
+    "text": "Divisibility is only half the job. We also need to measure the size of the map.",
+    "phonemes": "dᵻvˌɪzᵻbˈɪlᵻɾi ɪz ˈoʊnli hˈæf ðə dʒˈɑːb. wiː ˈɔːlsoʊ nˈiːd tə mˈɛʒɚ ðə sˈaɪz ʌvðə mˈæp.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "061.wav",
+    "duration": 4.77225
+  },
+  {
+    "text": "Imagine how far it stretches vectors, and how much space a cell of each lattice takes up.",
+    "phonemes": "ɪmˈædʒɪn hˌaʊ fˈɑːɹ ɪt stɹˈɛtʃᵻz vˈɛktɚz, ænd hˌaʊ mˈʌtʃ spˈeɪs ɐ sˈɛl ʌv ˈiːtʃ lˈæɾɪs tˈeɪks ˈʌp.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "062.wav",
+    "duration": 5.226666666666667
+  },
+  {
+    "text": "The proof compares those measurements with the prime factors forced into the map. The large terms match, even down to the linear term.",
+    "phonemes": "ðə pɹˈuːf kəmpˈɛɹz ðoʊz mˈɛʒɚmənts wɪððə pɹˈaɪm fˈæktɚz fˈɔːɹst ˌɪntʊ ðə mˈæp. ðə lˈɑːɹdʒ tˈɜːmz mˈætʃ, ˈiːvən dˌaʊn tə ðə lˈɪnɪɹ tˈɜːm.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "063.wav",
+    "duration": 7.701333333333333
+  },
+  {
+    "text": "It also has to control denominators and show that many maps together reach almost the whole target space. Those are major theorems we're using here.",
+    "phonemes": "ɪɾ ˈɔːlsoʊ hɐz tə kəntɹˈoʊl dᵻnˈɑːmᵻnˌeɪɾɚz ænd ʃˈoʊ ðæt mˈɛni mˈæps təɡˌɛðɚ ɹˈiːtʃ ˈɔːlmoʊst ðə hˈoʊl tˈɑːɹɡɪt spˈeɪs. ðoʊz ɑːɹ mˈeɪdʒɚ θˈiəɹəmz wɪɹ jˈuːzɪŋ hˈɪɹ.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "064.wav",
+    "duration": 9.216
+  },
+  {
+    "text": "So how many lifts should we chain together? Let's say x is ten thousand.",
+    "phonemes": "sˌoʊ hˌaʊ mˈɛni lˈɪfts ʃˌʊd wiː tʃˈeɪn təɡˈɛðɚ? lˈɛts sˈeɪ ˈɛks ɪz tˈɛn θˈaʊzənd.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "065.wav",
+    "duration": 3.9466666666666668
+  },
+  {
+    "text": "There's a cost at the two ends. We collect the gain from divisibility m times, so the cost per lift falls like x over m.",
+    "phonemes": "ðɛɹz ɐ kˈɔst æt ðə tˈuː ˈɛndz. wiː kəlˈɛkt ðə ɡˈeɪn fɹʌm dᵻvˌɪzᵻbˈɪlᵻɾi ˈɛm tˈaɪmz, sˌoʊ ðə kˈɔst pɜː lˈɪft fˈɔːlz lˈaɪk ˈɛks ˌoʊvɚɹ ˈɛm.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "066.wav",
+    "duration": 7.502041666666667
+  },
+  {
+    "text": "But the accumulated errors, after the same division, grow like m.",
+    "phonemes": "bˌʌt ðɪ ɐkjˈuːmjʊlˌeɪɾᵻd ˈɛɹɚz, ˈæftɚ ðə sˈeɪm dᵻvˈɪʒən, ɡɹˈoʊ lˈaɪk ˈɛm.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "067.wav",
+    "duration": 3.84
+  },
+  {
+    "text": "Try ten lifts. Then a thousand. Either way, one cost is a thousand.",
+    "phonemes": "tɹˈaɪ tˈɛn lˈɪfts. ðˈɛn ɐ θˈaʊzənd. ˈiːðɚ wˈeɪ, wˈʌn kˈɔst ɪz ɐ θˈaʊzənd.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "068.wav",
+    "duration": 4.394666666666667
+  },
+  {
+    "text": "At a hundred lifts, both costs are just a hundred. In general, they balance at the square root of x.",
+    "phonemes": "æɾə hˈʌndɹɪd lˈɪfts, bˈoʊθ kˈɔsts ɑːɹ dʒˈʌst ɐ hˈʌndɹɪd. ɪn dʒˈɛnɚɹəl, ðeɪ bˈæləns æt ðə skwˈɛɹ ɹˈuːt ʌv ˈɛks.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "069.wav",
+    "duration": 5.9093333333333335
+  },
+  {
+    "text": "Two more costs come from the dimensions and the size of a table of residue classes.",
+    "phonemes": "tˈuː mˈɔːɹ kˈɔsts kˈʌm fɹʌmðə dᵻmˈɛnʃənz ænd ðə sˈaɪz əvə tˈeɪbəl ʌv ɹˈɛsɪdˌuː klˈæsᵻz.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "070.wav",
+    "duration": 4.970666666666666
+  },
+  {
+    "text": "The proof chooses those parameters so neither cost spoils the square root, allowing tiny extra powers of x.",
+    "phonemes": "ðə pɹˈuːf tʃˈuːzᵻz ðoʊz pɚɹˈæmɪɾɚz sˌoʊ nˈiːðɚ kˈɔst spˈɔɪlz ðə skwˈɛɹ ɹˈuːt, ɐlˈaʊɪŋ tˈaɪni ˈɛkstɹə pˈaʊɚz ʌv ˈɛks.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "071.wav",
+    "duration": 6.848
+  },
+  {
+    "text": "That's why the length of the chain matters. If the rising cost grew like m squared instead, the best exponent here would be two thirds.",
+    "phonemes": "ðæts wˌaɪ ðə lˈɛŋθ ʌvðə tʃˈeɪn mˈæɾɚz. ɪf ðə ɹˈaɪzɪŋ kˈɔst ɡɹˈuː lˈaɪk ˈɛm skwˈɛɹd ɪnstˈɛd, ðə bˈɛst ɛkspˈoʊnənt hˈɪɹ wʊd biː tˈuː θˈɜːdz.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "072.wav",
+    "duration": 8.042666666666667
+  },
+  {
+    "text": "One last obstacle. The construction favors certain primes. We need a statement about all of them.",
+    "phonemes": "wˈʌn lˈæst ˈɑːbstəkəl. ðə kənstɹˈʌkʃən fˈeɪvɚz sˈɜːʔn pɹˈaɪmz. wiː nˈiːd ɐ stˈeɪtmənt ɐbˌaʊt ˈɔːl ʌv ðˌɛm.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "073.wav",
+    "duration": 5.930666666666666
+  },
+  {
+    "text": "The original proof groups prime powers by remainders, then averages over shifts so every column gets equal time.",
+    "phonemes": "ðɪ ɚɹˈɪdʒɪnəl pɹˈuːf ɡɹˈuːps pɹˈaɪm pˈaʊɚz baɪ ɹᵻmˈeɪndɚz, ðˈɛn ˈævɹɪdʒᵻz ˌoʊvɚ ʃˈɪfts sˌoʊ ˈɛvɹi kˈɑːlʌm ɡˈɛts ˈiːkwəl tˈaɪm.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "074.wav",
+    "duration": 7.168
+  },
+  {
+    "text": "Two arithmetic tests remain. Think of them as signs. Multiply out the two factors.",
+    "phonemes": "tˈuː ɚɹˈɪθmətˌɪk tˈɛsts ɹᵻmˈeɪn. θˈɪŋk ʌv ðˌɛm æz sˈaɪnz. mˌʌltɪplˈaɪ ˈaʊt ðə tˈuː fˈæktɚz.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "075.wav",
+    "duration": 5.482666666666667
+  },
+  {
+    "text": "The one counts everything. The other three terms give signed versions of our sum.",
+    "phonemes": "ðə wˈʌn kˈaʊnts ˈɛvɹɪθˌɪŋ. ðɪ ˈʌðɚ θɹˈiː tˈɜːmz ɡˈɪv sˈaɪnd vˈɜːʒənz ʌv ˌaʊɚ sˈʌm.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "076.wav",
+    "duration": 4.522666666666667
+  },
+  {
+    "text": "By choosing the two auxiliary primes carefully, the proof keeps all three corrections small. That gives the upper bound on G.",
+    "phonemes": "baɪ tʃˈuːzɪŋ ðə tˈuː ɔːksˈɪliəɹi pɹˈaɪmz kˈɛɹfəli, ðə pɹˈuːf kˈiːps ˈɔːl θɹˈiː kɚɹˈɛkʃənz smˈɔːl. ðæt ɡˈɪvz ðɪ ˌʌpɚ bˈaʊnd ˌɔn dʒˈiː.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "077.wav",
+    "duration": 7.552
+  },
+  {
+    "text": "Back to the waves. Could a zero off the line hide behind cancellations?",
+    "phonemes": "bˈæk tə ðə wˈeɪvz. kʊd ɐ zˈiəɹoʊ ˈɔf ðə lˈaɪn hˈaɪd bᵻhˌaɪnd kˌænsɪlˈeɪʃənz?",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "078.wav",
+    "duration": 4.352
+  },
+  {
+    "text": "A Mellin transform turns our remainder into a complex function. A zero of zeta in the strip becomes a pole, a point where that function blows up.",
+    "phonemes": "ɐ mˈɛlᵻn tɹænsfˈɔːɹm tˈɜːnz ˌaʊɚ ɹᵻmˈeɪndɚɹ ˌɪntʊ ɐ kˈɑːmplɛks fˈʌŋkʃən. ɐ zˈiəɹoʊ ʌv zˈeɪɾə ɪnðə stɹˈɪp bɪkˌʌmz ɐ pˈoʊl, ɐ pˈɔɪnt wˌɛɹ ðæt fˈʌŋkʃən blˈoʊz ˈʌp.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "079.wav",
+    "duration": 9.194666666666667
+  },
+  {
+    "text": "Taking high derivatives concentrates the integral's weight inside one of the long intervals where we control G.",
+    "phonemes": "tˈeɪkɪŋ hˈaɪ dᵻɹˈɪvətˌɪvz kˈɑːnsəntɹˌeɪts ðɪ ˈɪntᵻɡɹəlz wˈeɪt ɪnsˈaɪd wˈʌn ʌvðə lˈɔŋ ˈɪntɚvəlz wˌɛɹ wiː kəntɹˈoʊl dʒˈiː.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "080.wav",
+    "duration": 6.8693333333333335
+  },
+  {
+    "text": "Here's why an upper bound helps. Add a number to its absolute value. Everything negative disappears.",
+    "phonemes": "hˈɪɹz wˌaɪ ɐn ˌʌpɚ bˈaʊnd hˈɛlps. ˈæd ɐ nˈʌmbɚ tʊ ɪts ˈæbsəlˌuːt vˈæljuː. ˈɛvɹɪθˌɪŋ nˈɛɡətˌɪv dˌɪsɐpˈɪɹz.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "081.wav",
+    "duration": 6.058666666666666
+  },
+  {
+    "text": "The triangle inequality applies that trick to the weighted integral. It bounds an oscillating term together with a nonoscillating one.",
+    "phonemes": "ðə tɹˈaɪæŋɡəl ɪniːkwˈɔlᵻɾi ɐplˈaɪz ðæt tɹˈɪk tə ðə wˈeɪɾᵻd ˈɪntᵻɡɹəl. ɪt bˈaʊndz ɐn ˈɑːsɪlˌeɪɾɪŋ tˈɜːm təɡˌɛðɚ wɪð ɐ nˌɑːnˈɑːsɪlˌeɪɾɪŋ wˌʌn.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "082.wav",
+    "duration": 8.487916666666667
+  },
+  {
+    "text": "If a pole lay too far right, we could tune the frequency so one pole was uniquely closest.",
+    "phonemes": "ɪf ɐ pˈoʊl lˈeɪ tˈuː fˈɑːɹ ɹˈaɪt, wiː kʊd tˈuːn ðə fɹˈiːkwənsi sˌoʊ wˈʌn pˈoʊl wʌz juːnˈiːkli klˈoʊsɪst.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "083.wav",
+    "duration": 5.482666666666667
+  },
+  {
+    "text": "Its contribution to high derivatives would then outgrow the bound. More distant poles couldn't cancel it.",
+    "phonemes": "ɪts kˌɑːntɹɪbjˈuːʃən tə hˈaɪ dᵻɹˈɪvətˌɪvz wʊd ðˈɛn aʊtɡɹˈoʊ ðə bˈaʊnd. mˈɔːɹ dˈɪstənt pˈoʊlz kˌʊdənt kˈænsəl ɪt.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "084.wav",
+    "duration": 6.229333333333333
+  },
+  {
+    "text": "So for every positive epsilon, there are no zeros to the right of this boundary.",
+    "phonemes": "sˌoʊ fɔːɹ ˈɛvɹi pˈɑːzᵻtˌɪv ˈɛpsɪlˌɑːn, ðɛɹˌɑːɹ nˈoʊ zˈiəɹoʊz tə ðə ɹˈaɪt ʌv ðɪs bˈaʊndɚɹi.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "085.wav",
+    "duration": 4.778666666666667
+  },
+  {
+    "text": "Let epsilon shrink. The functional equation reflects zeros across the middle, ruling out the left side too.",
+    "phonemes": "lˈɛt ˈɛpsɪlˌɑːn ʃɹˈɪŋk. ðə fˈʌŋkʃənəl ᵻkwˈeɪʒən ɹᵻflˈɛkts zˈiəɹoʊz əkɹˌɑːs ðə mˈɪdəl, ɹˈuːlɪŋ ˈaʊt ðə lˈɛft sˈaɪd tˈuː.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "086.wav",
+    "duration": 6.5837916666666665
+  },
+  {
+    "text": "That leaves exactly one line.",
+    "phonemes": "ðæt lˈiːvz ɛɡzˈæktli wˈʌn lˈaɪn.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "087.wav",
+    "duration": 1.8066666666666666
+  },
+  {
+    "text": "We started with seven and eleven hiding inside a binomial coefficient.",
+    "phonemes": "wiː stˈɑːɹɾᵻd wɪð sˈɛvən ænd ᵻlˈɛvən hˈaɪdɪŋ ɪnsˈaɪd ɐ baɪnˈoʊmɪəl kˌoʊɪfˈɪʃənt.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "088.wav",
+    "duration": 4.224
+  },
+  {
+    "text": "In Alpöge's proof, a chain of theta lifts plays the part of that integer.",
+    "phonemes": "ɪn ˌɑːlpˈɜːɡɛz pɹˈuːf, ɐ tʃˈeɪn ʌv θˈeɪɾə lˈɪfts plˈeɪz ðə pˈɑːɹt ʌv ðæt ˈɪntɪdʒɚ.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "089.wav",
+    "duration": 4.16
+  },
+  {
+    "text": "And the same one half appears twice. Once in the best length of the chain, and once in the location of every nontrivial zero.",
+    "phonemes": "ænd ðə sˈeɪm wˈʌn hˈæf ɐpˈɪɹz twˈaɪs. wˈʌns ɪnðə bˈɛst lˈɛŋθ ʌvðə tʃˈeɪn, ænd wˈʌns ɪnðə loʊkˈeɪʃən ʌv ˈɛvɹi nˌɑːntɹˈɪvɪəl zˈiəɹoʊ.",
+    "voice": "af_heart",
+    "speed": 0.98,
+    "file": "090.wav",
+    "duration": 7.637333333333333
+  }
+]

@@ -1,0 +1,115 @@
+How many ways can you choose six people from a group of twelve?
+Nine hundred and twenty-four. Now here's a stranger question.
+Why does that answer have to be divisible by both seven and eleven?
+
+Write twelve choose six as a fraction of factorials.
+Seven and eleven both appear upstairs. Neither can appear downstairs.
+So their product divides our answer.
+And choosing exactly six people gives fewer possibilities than choosing any subset at all.
+
+Now double any positive integer, n. Every prime between n and twice n survives the same cancellation.
+Their product fits under four to the power n.
+Take logarithms, and a product becomes a sum. We've bounded a count of primes, weighted by their logarithms, just by measuring one integer.
+
+This little trick is a way into Levent Alpöge's first Riemann hypothesis proof, discovered with Claude.
+The Lean and Mathlib teams verified the formal proof in November of twenty twenty-six.
+We'll follow Michael Rubinstein's guide to the zeta case, and see why a square root turns up in the middle of the argument.
+
+Here's the Riemann zeta function. Start by adding inverse powers of the positive integers.
+To the right of one, unique factorization lets us rewrite the sum as a product over primes.
+Expand those factors. For instance, the term for twelve comes from two squared, times three. It appears exactly once.
+
+Analytic continuation extends zeta into this strip, where the original series no longer converges.
+Slide up the middle line. On the right, we're tracing the actual output of zeta.
+Watch it pass through zero. That's the first positive height where this happens.
+The Riemann hypothesis says every zero in the strip has real part one half.
+
+How could counting primes pin those dots to a line?
+Start with a row of integers. Keep the primes, and also their powers.
+Four and eight each get the weight log two. Nine gets log three. Six gets nothing.
+These are the weights that appear when you take the logarithmic derivative of the prime product, with a minus sign.
+
+Now slide a cutoff, x, to the right. Each weight switches on as the cutoff passes it.
+Watch five. At five, its contribution is zero. At ten, it's log five. At fifteen, twice that.
+Every prime power draws a ramp like this. Add all the ramps, and call the result S of x.
+
+Most of that growth is predictable. Subtract this smooth curve, where gamma is Euler's constant.
+Call the tiny leftover G. Let's magnify it.
+Here's the surprise. We can draw almost the same wiggles using just the first few pairs of zeta zeros.
+As more pairs join in, see how the gold trace picks up the finer bends of the blue one.
+
+Why does this work? In the explicit formula, a zero contributes a constant times x raised to that complex zero.
+Write the zero as beta plus i times t. The imaginary part sets the rhythm on a logarithmic axis.
+The real part sets the size. Change beta from one half to three quarters, and watch the peaks grow faster.
+But waves can cancel. We'll come back to how the proof gets around that.
+
+Here's the target. Keep G below x to the one half plus epsilon, for every positive epsilon.
+The proof only needs this on certain long intervals, arbitrarily far out. And it only needs an upper bound.
+That's exactly the direction our old divisibility trick gives us. We just need much finer control than a binomial coefficient can offer.
+
+To see the new idea, try counting the roots of a nonzero polynomial.
+If each root occurs three times, then three roots already use up nine degrees.
+In general, divide the degree by the multiplicity to bound the number of distinct roots.
+Stepanov used this idea to count points on curves over finite fields. What could play the role of multiplicity for primes?
+
+Think of repeated factors. If three divides every entry of one integer matrix, and also every entry of another, what happens when we multiply them?
+Every entry of the product is a sum of multiples of nine.
+Multiply by a third such matrix, and you get a factor of twenty-seven. The exponents add up, one step at a time.
+So what matrices could possibly know about primes?
+
+Start with a square lattice. Count the dots on each circle by its squared radius.
+At one there are four. At two, another four. At three, none. And at five, eight.
+Store those counts as coefficients of a power series. This is a theta series.
+It has two useful faces. Its coefficients count things, and for a fixed input between zero and one, its terms decay like a Gaussian.
+
+A theta lift uses a theta function to turn one function into another.
+In a finite version, picture a matrix. Each entry uses derivatives of a special theta series attached to a pair of lattices.
+Here we actually differentiate functions. Their derivatives carry information about prime factors.
+
+Here's a smaller example from Rubinstein's guide. This cousin of sine is called the lemniscate sine.
+Its seventeenth derivative at zero is an integer. Look how many factors of three it contains.
+Why three? In the Gaussian integers, five splits into two factors, while three stays prime. We call three inert.
+For these inert primes, there's a formula guaranteeing divisibility. For three, it predicts at least six copies. We get exactly six.
+
+The special theta lifts have a related guarantee. Here's the shape of one contribution, before rounding and other losses.
+Take the derivative order, a, divide by a prime power, subtract a weight, and keep only the positive part.
+Now pull out the weight. If x is a divided by that weight, there's our ramp again.
+And chaining the lifts lets the divisibility accumulate. This is the analogue of Stepanov's multiplicity.
+
+Divisibility is only half the job. We also need to measure the size of the map.
+Imagine how far it stretches vectors, and how much space a cell of each lattice takes up.
+The proof compares those measurements with the prime factors forced into the map. The large terms match, even down to the linear term.
+It also has to control denominators and show that many maps together reach almost the whole target space. Those are major theorems we're using here.
+
+So how many lifts should we chain together? Let's say x is ten thousand.
+There's a cost at the two ends. We collect the gain from divisibility m times, so the cost per lift falls like x over m.
+But the accumulated errors, after the same division, grow like m.
+Try ten lifts. Then a thousand. Either way, one cost is a thousand.
+At a hundred lifts, both costs are just a hundred. In general, they balance at the square root of x.
+
+Two more costs come from the dimensions and the size of a table of residue classes.
+The proof chooses those parameters so neither cost spoils the square root, allowing tiny extra powers of x.
+That's why the length of the chain matters. If the rising cost grew like m squared instead, the best exponent here would be two thirds.
+
+One last obstacle. The construction favors certain primes. We need a statement about all of them.
+The original proof groups prime powers by remainders, then averages over shifts so every column gets equal time.
+Two arithmetic tests remain. Think of them as signs. Multiply out the two factors.
+The one counts everything. The other three terms give signed versions of our sum.
+By choosing the two auxiliary primes carefully, the proof keeps all three corrections small. That gives the upper bound on G.
+
+Back to the waves. Could a zero off the line hide behind cancellations?
+A Mellin transform turns our remainder into a complex function. A zero of zeta in the strip becomes a pole, a point where that function blows up.
+Taking high derivatives concentrates the integral's weight inside one of the long intervals where we control G.
+
+Here's why an upper bound helps. Add a number to its absolute value. Everything negative disappears.
+The triangle inequality applies that trick to the weighted integral. It bounds an oscillating term together with a nonoscillating one.
+If a pole lay too far right, we could tune the frequency so one pole was uniquely closest.
+Its contribution to high derivatives would then outgrow the bound. More distant poles couldn't cancel it.
+
+So for every positive epsilon, there are no zeros to the right of this boundary.
+Let epsilon shrink. The functional equation reflects zeros across the middle, ruling out the left side too.
+That leaves exactly one line.
+
+We started with seven and eleven hiding inside a binomial coefficient.
+In Alpöge's proof, a chain of theta lifts plays the part of that integer.
+And the same one half appears twice. Once in the best length of the chain, and once in the location of every nontrivial zero.

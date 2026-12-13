@@ -1,0 +1,115 @@
+De quantas formas dá para escolher 6 pessoas entre 12?
+924. Agora vem uma pergunta mais curiosa.
+Por que esse número tem que ser divisível por 7 e por 11?
+
+Escreva o binomial de 12 sobre 6 como uma razão de fatoriais.
+O 7 e o 11 aparecem no numerador. Nenhum deles aparece no denominador.
+Logo, o produto deles divide 924.
+Escolher exatamente 6 pessoas dá menos opções do que escolher um subconjunto qualquer.
+
+Dobre um inteiro positivo n. Todo primo entre n e 2n escapa do cancelamento.
+O produto desses primos fica abaixo de 4^n.
+Com logaritmos, o produto vira soma. Só pelo tamanho de um inteiro, limitamos a soma dos logaritmos desses primos.
+
+Esse truque ajuda a entender a primeira prova da hipótese de Riemann de Levent Alpöge, descoberta com o Claude.
+As equipes do Lean e da Mathlib verificaram a prova formal em novembro de 2026.
+Vamos seguir o guia de Michael Rubinstein sobre a zeta e ver por que surge uma raiz quadrada no argumento.
+
+Esta é a função zeta de Riemann. Some os inversos das potências dos inteiros positivos.
+À direita de 1, a fatoração única permite reescrever a soma como um produto sobre os primos.
+Expanda os fatores. O termo de 12, por exemplo, vem de 2² vezes 3. Ele aparece uma única vez.
+
+A continuação analítica estende a zeta a esta faixa, onde a série original já não converge.
+Suba pela reta central. À direita, traçamos os valores da zeta.
+Veja a curva passar pelo zero. É a primeira altura positiva em que isso acontece.
+A hipótese de Riemann diz que todo zero nessa faixa tem parte real 1/2.
+
+Como contar primos pode fixar esses pontos numa reta?
+Alinhe os inteiros. Mantenha os primos e suas potências.
+O 4 e o 8 têm peso log 2 cada um. O 9 recebe log 3. O 6 fica sem peso.
+Esses pesos vêm da derivada logarítmica do produto sobre os primos, com o sinal trocado.
+
+Mova o limite x para a direita. Cada peso entra em ação quando x passa por ele.
+Observe o 5. Em 5, sua contribuição é zero. Em 10, é log 5. Em 15, é o dobro.
+Cada potência de primo gera uma rampa assim. Some as rampas e chame o resultado de S(x).
+
+Boa parte do crescimento é previsível. Subtraia esta curva suave. Aqui, γ é a constante de Euler.
+Vamos chamar o pequeno resto de G e ampliá-lo.
+Eis a surpresa. Só com os primeiros pares de zeros da zeta, reproduzimos quase as mesmas oscilações.
+Ao incluir mais pares, veja a curva dourada acompanhar os detalhes do traço azul.
+
+Por que isso funciona? Na fórmula explícita, cada zero contribui com uma constante vezes x elevado a esse zero complexo.
+Escreva o zero como β + it. A parte imaginária dita o ritmo num eixo logarítmico.
+A parte real dá a amplitude. Mude β de 1/2 para 3/4 e veja os picos crescerem mais depressa.
+Mas as ondas podem se anular. Já vamos ver como a prova resolve isso.
+
+A meta é manter G abaixo de x^(1/2 + ε) para todo ε positivo.
+Basta que isso valha em certos intervalos longos, tão longe quanto se queira. E basta um limite superior.
+Nosso truque da divisibilidade dá um limite nesse sentido. Só precisamos de mais precisão do que um coeficiente binomial oferece.
+
+Para entender a nova ideia, tente contar as raízes de um polinômio não nulo.
+Se cada raiz ocorre 3 vezes, só 3 raízes distintas já exigem grau 9.
+Em geral, o grau dividido pela multiplicidade limita o número de raízes distintas.
+Stepanov usou essa ideia para contar pontos em curvas sobre corpos finitos. E nos primos, o que faria o papel da multiplicidade?
+
+Pense em fatores repetidos. Se 3 divide todas as entradas de duas matrizes de inteiros, o que acontece ao multiplicá-las?
+Cada entrada do produto é uma soma de múltiplos de 9.
+Multiplique por uma terceira matriz assim e surge um fator 27. Os expoentes se somam a cada passo.
+Mas que matrizes nos diriam algo sobre os primos?
+
+Num reticulado quadrado, conte os pontos de cada circunferência pelo quadrado do raio.
+Para 1, são 4 pontos. Para 2, mais 4. Para 3, nenhum. E para 5, são 8.
+Use as contagens como coeficientes de uma série de potências. É uma série teta.
+Há duas vantagens. Os coeficientes dão contagens e, para um valor fixo entre 0 e 1, os termos decaem como uma gaussiana.
+
+Um levantamento teta usa uma função teta para transformar uma função em outra.
+No caso finito, imagine uma matriz. Cada entrada usa derivadas de uma série teta especial ligada a um par de reticulados.
+Aqui, de fato derivamos funções. As derivadas revelam fatores primos.
+
+Veja um exemplo mais simples do guia de Rubinstein. Este parente do seno é o seno lemniscático.
+Sua derivada de ordem 17 em zero é um inteiro. Veja quantos fatores 3 ele contém.
+Por que 3? Nos inteiros de Gauss, 5 se decompõe em dois fatores, mas 3 continua primo. Dizemos que 3 é inerte.
+Para primos inertes, uma fórmula garante a divisibilidade. Para o 3, prevê pelo menos 6 fatores. Temos exatamente 6.
+
+Os levantamentos teta especiais dão uma garantia parecida. Veja uma contribuição antes dos arredondamentos e de outras perdas.
+Divida a ordem da derivada, a, por uma potência de primo. Subtraia um peso e retenha só a parte positiva.
+Ponha o peso em evidência. Se x é a razão entre a ordem e o peso, a rampa reaparece.
+Encadear os levantamentos acumula fatores primos. É o análogo da multiplicidade de Stepanov.
+
+A divisibilidade é só metade do trabalho. Falta medir o tamanho da aplicação.
+Imagine quanto ela estica os vetores e o espaço que uma célula de cada reticulado ocupa.
+A prova compara essas medidas com os fatores primos exigidos na aplicação. Os termos dominantes coincidem até o termo linear.
+Também é preciso controlar denominadores e mostrar que várias aplicações juntas cobrem quase todo o espaço de chegada. Isso exige teoremas importantes.
+
+Quantos levantamentos devemos encadear? Digamos que x seja 10 mil.
+Há um custo nas duas pontas. Como o ganho de divisibilidade se repete m vezes, o custo por levantamento cai como x/m.
+Mas os erros acumulados, após a mesma divisão, crescem como m.
+Tente 10 levantamentos. Depois, mil. Nos dois casos, um dos custos é mil.
+Com 100 levantamentos, cada custo é só 100. Em geral, eles se equilibram na raiz quadrada de x.
+
+Outros dois custos vêm das dimensões e do tamanho de uma tabela de classes de resíduos.
+A escolha desses parâmetros preserva a raiz quadrada, com fatores extras de x elevados a expoentes bem pequenos.
+Por isso o comprimento da cadeia importa. Se o custo crescente fosse proporcional a m², o melhor expoente aqui seria 2/3.
+
+Um último obstáculo. A construção favorece certos primos. Precisamos de um resultado para todos.
+A prova agrupa potências de primos pelos restos e tira a média dos deslocamentos para dar o mesmo peso a cada coluna.
+Restam dois testes aritméticos. Pense neles como sinais. Expanda o produto.
+O 1 conta tudo. Os outros três termos são versões da soma com sinais.
+Uma boa escolha dos dois primos auxiliares mantém pequenas as três correções. Assim obtemos o limite superior para G.
+
+De volta às ondas. Um zero fora da reta poderia se esconder nos cancelamentos?
+A transformada de Mellin leva o resto a uma função complexa. Um zero da zeta na faixa vira um polo, onde o módulo da função tende ao infinito.
+Derivadas de ordem alta concentram o peso da integral num dos longos intervalos em que controlamos G.
+
+Veja por que o limite superior ajuda. Some um número ao seu valor absoluto. Os negativos viram zero.
+A desigualdade triangular aplica o truque à integral ponderada. Ela limita em conjunto um termo oscilante e outro que não oscila.
+Se houvesse um polo muito à direita, daria para ajustar a frequência e deixar um único polo mais próximo.
+Sua contribuição às derivadas de ordem alta superaria o limite. Polos mais distantes não poderiam anulá-la.
+
+Para todo ε positivo, não há zeros à direita desta fronteira.
+Faça ε tender a zero. A equação funcional reflete os zeros em torno da reta central e também exclui o lado esquerdo.
+Sobra uma única reta.
+
+Começamos com 7 e 11 escondidos num coeficiente binomial.
+Na prova de Alpöge, uma cadeia de levantamentos teta faz o papel desse inteiro.
+O mesmo 1/2 aparece duas vezes. No comprimento ideal da cadeia e na posição de cada zero não trivial.
