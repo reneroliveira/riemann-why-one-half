@@ -3,7 +3,7 @@
 >
 > This video and all original project content were produced entirely with AI. I have not independently verified any of the results, proofs, explanations, or other claims presented here. I share this as a personal experiment in mathematical visualization. **I make no claim that the Riemann hypothesis has been proved, and I do not endorse the conclusions presented in the video.**
 >
-> The project owner identified the model as **ChatGPT 6.3 Astra**. The exact model designation could not be independently confirmed. Kokoro generated the voice. Any discussion of verification describes what the cited sources report.
+> The project owner identified the model as **ChatGPT 6.3 Astra**. Kokoro generated the voice. Any discussion of verification describes what the cited sources report.
 
 # Why one half?
 
