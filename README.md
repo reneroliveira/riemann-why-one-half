@@ -19,7 +19,7 @@ The intended audience is a mathematics undergraduate familiar with complex numbe
 
 Both video files include English narration, selectable English and Brazilian Portuguese subtitles, and chapter markers. The published edition opens with a nine-second disclaimer.
 
-- [Full HD video](https://reneroliveira.github.io/riemann-why-one-half/assets/Why-one-half.mp4) and [smaller mobile version](docs/assets/Why-one-half-mobile.mp4)
+- [Full HD video](https://reneroliveira.github.io/riemann-why-one-half/assets/Why-one-half.mp4) and [smaller mobile version](https://reneroliveira.github.io/riemann-why-one-half/assets/Why-one-half-mobile.mp4)
 - [English subtitles](https://reneroliveira.github.io/riemann-why-one-half/assets/Why-one-half.en.srt) and [Brazilian Portuguese subtitles](https://reneroliveira.github.io/riemann-why-one-half/assets/Why-one-half.pt-BR.srt)
 - [Complete project ZIP](https://github.com/reneroliveira/riemann-why-one-half/archive/refs/heads/main.zip) and [source code with narration clips](https://reneroliveira.github.io/riemann-why-one-half/assets/Why-one-half-source.zip)
 - [Narration script](film/script.txt) and [numerical plot calculations](film/data.py)
